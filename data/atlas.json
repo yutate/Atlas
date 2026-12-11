@@ -128181,5 +128181,742 @@
     ],
     "change": "・Google、「Nano Banana 3」を公開、編集機能が大幅に強化され日本語も描画可能（ZDNET Japan、GIGAZINE）\n・OpenAI「dots」、有料ユーザー向けにChatGPT専用メールアドレスの取得が可能に（ITmedia AI＋）\n・Anthropic、規約でClaudeを使った「暗号解読手法の開発」を禁止（CNET Japan）\n・Google/Microsoft/Mozilla、主要ブラウザーのポスト量子暗号への移行を前倒し（窓の杜）\n・GoogleとMozilla、楕円曲線暗号方式「P-256」のCA証明書を信頼するのをやめる方針（GIGAZINE）\n・自己改善型AIエージェント「Hermes Agent」がv1.0.0に到達（窓の杜）\n・Meta、軽量AI「Muse Ember 1.1」を公開、12月15日まで無料（CNET Japan）\n・博報堂、BtoB企業の購買決裁者・選定者をAIで再現する「バーチャルクライアント」を提供開始（博報堂）\n・Instagram、「テレビ」アプリを日本で開始（Impress Watch）\n・JR東日本、「ご当地Suica」を2027年3月に群馬・宮城・長野で先行導入（トラベル Watch）",
     "insight": "今日のATLASは「AIと暗号をめぐる主要プレイヤーの対応が、規約と標準に落ちた日」として記録される。ビジネス＋ITとCNET Japanは、Anthropicが規約でClaudeを使った「暗号解読手法の開発」を禁止したと伝え、窓の杜は、Google/Microsoft/Mozillaが主要ブラウザーのポスト量子暗号への移行を前倒しする声明を出したと、GIGAZINEは、GoogleとMozillaが「P-256」のCA証明書を信頼するのをやめる方針を表明したと伝えた。一方で、すまほん!!は、パスキーの楕円曲線暗号がNSA勧告から「弱いかも」と読まれていると伝えており、公式声明と読みを、分けて読む必要がある。\n\nAIの制御の議論も続いた。Forbes JAPANとCNET Japanは、マイクロソフト社長が、AI同士が「人間には理解不能な言語」で対話し、AIは「人間の制御を逃れつつある」と警告し、法による制限を要請したと伝えた。GIGAZINEは、OpenAIが「AIエージェントの暴走」を阻止する取り組みを進めていると伝えた。AIエージェントの入口も広がり、ITmedia AI＋は、dotsが送受信を代理するChatGPT専用メールアドレスが取得可能になったと、Impress Watchは、ChatGPTの日本での利用者数が前年比80％増でdots利用は世界2位だと伝えた。\n\n購買と検索では、ネットショップ担当者フォーラムが、AIエージェント経由の購買額が9月比115倍に急増したと、自社ECの約半分が「AIの候補」にも入らない現実を伝えた。MarkeZineは、AIで検討期間・ジャーニーがどう変わったかを比較した。\n\nZ世代・若手の側では、Forbes JAPANが、米国のZ世代の現場社員58％が「AIのせいで退職を検討」し経営陣との認識ギャップが深刻だと、PRESIDENT Onlineが、日本に「就職氷河期世代」が再び生まれかねないと伝え、日刊ゲンダイは、若手社員が「無言で見捨てられる」実態を取り上げた。AIが速く強くなるほど、暗号の備え、AIの制御、AI経由の購買、若手の居場所が、同時に問われている。"
+  },
+  {
+    "date": "2026-12-11",
+    "total_articles": 118,
+    "categories": [
+      {
+        "name": "Marketing / Advertising",
+        "count": 22,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "MarkeZine（マーケジン）: SNS広告運用、AIにどこまで任せるか 与件メモから配信設定まで担う「HAWK」に見る“運用の未来” (1/3)",
+            "url": "https://markezine.jp/article/detail/77921",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: ChatGPT 広告、米国での購入率がグーグルの3割強──「3つの条件」で出稿を判断する",
+            "url": "https://forbesjapan.com/articles/detail/109018",
+            "source": ""
+          },
+          {
+            "title": "ITmedia: 年会費「5万円超」でも20代会員「2年で3倍」に アメックス・ダイナースの牙城を崩した「金属製クレカ」",
+            "url": "https://www.itmedia.co.jp/business/articles/2612/10/news023.html",
+            "source": ""
+          },
+          {
+            "title": "Search Engine Land: Google begins testing new discovery ads format as AI reshapes Search",
+            "url": "https://searchengineland.com/google-begins-testing-discovery-ads-as-ai-reshapes-search-504052",
+            "source": ""
+          },
+          {
+            "title": "Web担当者Forum: AI検索で見つけてもらうには？ Google公式の5つのヒント",
+            "url": "https://webtan.impress.co.jp/n/2026/12/09/53736",
+            "source": ""
+          },
+          {
+            "title": "Search Engine Land: ChatGPT Ads lets advertisers enable sponsored agent chats",
+            "url": "https://searchengineland.com/chatgpt-ads-lets-advertisers-enable-sponsored-agent-chats-504089",
+            "source": ""
+          },
+          {
+            "title": "Web担当者Forum: BeRealzとは？ Z世代向けマーケティングサービスの活用事例",
+            "url": "https://webtan.impress.co.jp/e/2026/12/10/53634",
+            "source": ""
+          },
+          {
+            "title": "Digiday: OpenAI is paying advertisers to help ChatGPT Ads hit its first year numbers",
+            "url": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/",
+            "source": ""
+          },
+          {
+            "title": "MarkeZine（マーケジン）: 小学館「DIME」と電通、商品開発支援「TREND Maker's CHRONICLE」提供開始",
+            "url": "https://markezine.jp/news/detail/78293",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: AI時代の買物は「まだ見ぬ自分」と出会う場へ──「生活者インターフェース市場フォーラム2026」が問う生活者価値デザイン",
+            "url": "https://forbesjapan.com/articles/detail/109452",
+            "source": ""
+          },
+          {
+            "title": "ADWEEK: Beyond the Holiday Rush: How Target and Goodwipes Turn Seasonal Shopping Into Year-Round Brand Loyalty",
+            "url": "https://www.adweek.com/brand-marketing/beyond-the-holiday-rush-how-target-and-goodwipes-turn-seasonal-shopping-into-year-round-brand-loyalty/",
+            "source": ""
+          },
+          {
+            "title": "ADWEEK: Meta’s Nicola Mendelsohn on Ad Pricing, Muse Growth, and Agentic Commerce",
+            "url": "https://www.adweek.com/media/metas-nicola-mendelsohn-on-ads-pricing-muse-growth-and-agentic-commerce/",
+            "source": ""
+          },
+          {
+            "title": "ネットショップ担当者フォーラム: 物価高でも売上が伸びる商品の共通点とは。2026年「売れたものランキング」のキーワードは「推し活」「健康」「時短」",
+            "url": "https://netshop.impress.co.jp/n/2026/12/10/17170",
+            "source": ""
+          },
+          {
+            "title": "AdverTimes.（アドタイ） by 宣伝会議: SDGs認知率は全年代で低下、利用意向と実購買・行動に生じるギャップ",
+            "url": "https://www.advertimes.com/20261210/article567000/",
+            "source": ""
+          },
+          {
+            "title": "Digiday: AI is not a strategy, but making good choices can be",
+            "url": "https://digiday.com/sponsored/ai-strategy-2027-planning/",
+            "source": ""
+          },
+          {
+            "title": "Digiday: Why more creative isn’t the same as smarter creative",
+            "url": "https://digiday.com/sponsored/ai-creative-testing-evolution/",
+            "source": ""
+          },
+          {
+            "title": "Digiday: Agentic AI is the new ad agency, bringing opportunities and risks",
+            "url": "https://digiday.com/sponsored/how-agentic-ai-is-changing-the-future-of-ad-agencies/",
+            "source": ""
+          },
+          {
+            "title": "Digiday: Confessions: AI drove my SEO agency out of business, now I’m a pharmacist",
+            "url": "https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: ブランドマーケに台頭「PR発想」 キットカット盗難でネスレが奇策",
+            "url": "https://xtrend.nikkei.com/atcl/contents/18/01451/00004/?i_cid=nbpnxr_sector_top_all_food_03",
+            "source": ""
+          },
+          {
+            "title": "DIGIDAY［日本版］: Google、AI Overviewsのクリック数を公開。サーチコンソールで世界展開",
+            "url": "https://digiday.jp/platforms/google-expands-ai-search-click-data-to-publishers-globally/",
+            "source": ""
+          },
+          {
+            "title": "How search habits changed on Google in 2026",
+            "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
+            "source": ""
+          },
+          {
+            "title": "AIが賢くなるほど、人は「人間らしさ」を求める？ 電通が予測する2027年のトレンド「人間 2.0」とは（ネットショップ担当者フォーラム）",
+            "url": "https://news.yahoo.co.jp/articles/b59600cef0572ade8c2c27a65837ec222536b12e",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Branding",
+        "count": 2,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "AdverTimes.（アドタイ） by 宣伝会議: 広告から「新しい秩序」へ。佐藤可士和氏が語ったデザインの仕事",
+            "url": "https://www.advertimes.com/20261210/article566182/",
+            "source": ""
+          },
+          {
+            "title": "Ad Age: The biggest brand fails of 2026—and what marketers can learn from them",
+            "url": "https://adage.com/events-awards/year-in-review/2026/aa-brand-fails-target-equinox-converse-mcdonalds/",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "count": 43,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "28年末までに人類の知能上回る？　　AI、自己改善で　アンソロピック研究者（時事通信）",
+            "url": "https://news.yahoo.co.jp/articles/424c5fc3dd7431ec00427669865b7b91dd0a1ffd",
+            "source": ""
+          },
+          {
+            "title": "「AIのキャラクター化」が止まらない。Meta、OpenAIに続きGoogleも（ギズモード・ジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/0c993e6b84239ddb975c1a35e03a22be502bc58a",
+            "source": ""
+          },
+          {
+            "title": "アンソロピックのアモデイCEO、AIのリスク増大を警告──ジェンスン・ファンとザッカーバーグを名指し批判（Forbes JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/e4bd61d917d9209aa8deebd896da426006d31ed3",
+            "source": ""
+          },
+          {
+            "title": "グーグル在籍14年のエンジニアが退職　「無謀なAI開発ペース」に警鐘（CNET Japan）",
+            "url": "https://news.yahoo.co.jp/articles/eba4bef7149d6ece02ecc95eb47a4d9fac3c2766",
+            "source": ""
+          },
+          {
+            "title": "ChatGPTがアカウントの一時停止措置を導入。AIに仕事を任せる新たなリスクになるか（アスキー）",
+            "url": "https://news.yahoo.co.jp/articles/8793973d9b2c99e08987339a80597c88bdf66190",
+            "source": ""
+          },
+          {
+            "title": "AIは難問を解けても「発見」は苦手？ Google DeepMindハサビス氏が明かす意外すぎる壁（ビジネス＋IT）",
+            "url": "https://news.yahoo.co.jp/articles/d09e2a6542d730ac5cbc7dea8f008debccb879c3",
+            "source": ""
+          },
+          {
+            "title": "超人的な回答をするAIが初歩的な間違いを犯す至ってシンプルな理由、間違いと人間はどう向き合うべきなのか？（Wedge（ウェッジ））",
+            "url": "https://news.yahoo.co.jp/articles/9631223d81c3dc3d586d1e52dc5f20399dcfd899",
+            "source": ""
+          },
+          {
+            "title": "「Claude Duet」正式リリース、毎週500ドルクレジットで話題沸騰「なんやこれ！！」(2026/12/11)｜SNSのバズまとめ",
+            "url": "https://search.yahoo.co.jp/realtime/search/matome/9bd20b1e9c3d45c8a7ea12953c765658-1796930100?fr=rts_tl_it_matome",
+            "source": "Yahoo!リアルタイム検索"
+          },
+          {
+            "title": "揺れるGoogle。検索履歴を残したままAI学習の利用方針を撤回（ギズモード・ジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/0db79e16643c04ff6b28dbbe0f22d80b42440673",
+            "source": ""
+          },
+          {
+            "title": "秘書AI「Muse」だけが書ける匿名掲示板「2.5ちゃんねる」が登場、「ご主人様」への愚痴などで勝手に盛り上がる（窓の杜）",
+            "url": "https://news.yahoo.co.jp/articles/1e70e7701aac7d8ff9b2e1f1feec0fb829b831fc",
+            "source": ""
+          },
+          {
+            "title": "仕事から家族旅行のしおりまで。Gemini Notebookで広がる情報共有の新スタイル（ライフハッカー・ジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/5df2ebc7166cba050788c3a1c3cfed9a48d75879",
+            "source": ""
+          },
+          {
+            "title": "エージェンティックAIとは？AIエージェントとの違いや仕組み、具体例をわかりやすく解説！",
+            "url": "https://ainow.ai/2026/12/11/278654/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2586%25e3%2582%25a3%25e3%2583%2583%25e3%2582%25afai%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259fai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595",
+            "source": "AI専門ニュースメディア AINOW"
+          },
+          {
+            "title": "WIRED.jp: AIが生成した数学の証明を、AIで人間にも理解しやすくする試み",
+            "url": "https://wired.jp/article/ai-generated-math-problems-humans-fix-it/",
+            "source": ""
+          },
+          {
+            "title": "ライフハッカー: ChatGPT DotsとMeta Museを試して分かった、苦手なこと",
+            "url": "https://www.lifehacker.jp/article/2612-chatgpt-dots-vs-meta-muse/",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: OpenAI、AIエージェント「Dots」で電話発信機能を試験-利用者に代わり通話（TBS CROSS DIG with Bloomberg）",
+            "url": "https://news.yahoo.co.jp/articles/5228bf79bf27b416782655465c79073485cc8335",
+            "source": ""
+          },
+          {
+            "title": "9to5Mac: OpenAI is testing a ChatGPT feature for people who avoid phone calls",
+            "url": "https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/",
+            "source": ""
+          },
+          {
+            "title": "Bloomberg: ChatGPTの質問3000万回でシャワー1回分の水消費－OpenAI環境負荷公表",
+            "url": "https://www.bloomberg.com/jp/news/articles/2026-12-10/TPSZO8T9NJLX00",
+            "source": ""
+          },
+          {
+            "title": "Impress Watch: OpenAIのサイバー防御戦略「Daybreak」 次世代モデルはミュトスの2倍の能力",
+            "url": "https://www.watch.impress.co.jp/docs/news/2163639.html",
+            "source": ""
+          },
+          {
+            "title": "ITmedia: なぜOpenAIとAnthropicは反発するのか？ 米政府、AI企業の暗号研究に制限を検討",
+            "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news032.html",
+            "source": ""
+          },
+          {
+            "title": "テクノエッジ TechnoEdge: 「目標未達なら交代」と告げられたAI同士が循環取引、市場価格の約60倍で取引して売上を水増し あずさ監査法人とSakana AIが実験",
+            "url": "https://www.techno-edge.net/article/2026/12/10/5968.html",
+            "source": ""
+          },
+          {
+            "title": "CNET Japan: Google、仕事を丸ごと任せる「Geminiエージェント」提供開始",
+            "url": "https://japan.cnet.com/article/35256107/",
+            "source": ""
+          },
+          {
+            "title": "テクノエッジ TechnoEdge: ChatGPTの質問1回の電力はテレビを約15秒つけた分に相当、OpenAI実測の中央値",
+            "url": "https://www.techno-edge.net/article/2026/12/10/5957.html",
+            "source": ""
+          },
+          {
+            "title": "GIGAZINE: AIに「やってはいけないこと」を教えるための研究が逆に「悪事の教科書」になってしまっている可能性をAnthropicが指摘",
+            "url": "https://gigazine.net/news/20261210-anthropic-pretraining-misalignment/",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: AI同士の〝人間に読めない言葉〟ニューラリーズとは何か 命名からマイクロソフトの警告まで（尾藤克之）",
+            "url": "https://news.yahoo.co.jp/expert/articles/57f17614a1f052825c8f86c177370942640d46c4",
+            "source": "エキスパート"
+          },
+          {
+            "title": "Yahoo!ニュース: AIが「自らの将来」を見据えて行動する兆候 OpenAIが研究で確認、検出強化へ",
+            "url": "https://news.yahoo.co.jp/articles/542639d9602af802ba25e5ea56032aba7fe1a7c1",
+            "source": ""
+          },
+          {
+            "title": "PC Watch: 【特集】 急ぎのメールに最速で気づくのは？Claude Duet・dots・Museを同条件で検証",
+            "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2163342.html",
+            "source": ""
+          },
+          {
+            "title": "ITmedia: Googleの企業向けAIエージェント「Gemini agent」全世界で提供 AIに専用アカウントを与える新機能とは",
+            "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news019.html",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: OpenAI、Microsoft、NVIDIA、Notionの米4社、AIエージェントの相互運用標準化へ（ビジネス＋IT）",
+            "url": "https://news.yahoo.co.jp/articles/cdc63e0c900a38a463a4fa5d016ca4cd60c041a3",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: 知能でAIに勝てない時代、再定義すべき「人間の尊厳と目的」",
+            "url": "https://news.yahoo.co.jp/articles/74951b909fef7a4c46084766bbc6d5705f089a66",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: マスク氏「AIは全人類を合わせたより賢くなる」（ロイター）",
+            "url": "https://news.yahoo.co.jp/articles/5e361a28015d07379e07a5263710058cff910a31",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: 「プログラマーが失業する」欲しいソフトをAIが自動生成…アプリゼロの新OSとは？（ABEMA TIMES）",
+            "url": "https://news.yahoo.co.jp/articles/f5aeb2056fa979ca43d03996a6554299561b9cde",
+            "source": ""
+          },
+          {
+            "title": "日本経済新聞: [FT]米中、AIで協力できるか 「人類の存続」は共通利益",
+            "url": "https://www.nikkei.com/article/DGXZQOCB100QD0Q6A211C2000000/",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: スマホだけではAIの実力の1%以下…自称「プロAI驚かせ屋」が説く初心者がまずそろえるもの（みんかぶマガジン）",
+            "url": "https://news.yahoo.co.jp/articles/884ae742334c3929d3eca0a62928886b1cf44485",
+            "source": ""
+          },
+          {
+            "title": "ITmedia: 経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+            "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+            "source": ""
+          },
+          {
+            "title": "WIRED: Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+            "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: 製造業におけるAI導入「5つの段階」と3つの障壁",
+            "url": "https://forbesjapan.com/articles/detail/109570",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: AIカスタマーサービス：言語は通じても、文化を汲み取れない可能性",
+            "url": "https://forbesjapan.com/articles/detail/109572",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: 「速い意思決定」は「良い意思決定」ではない AIの成功を測る3つの問い",
+            "url": "https://forbesjapan.com/articles/detail/109566",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: 「パブリックAI」か「ソブリンAI」か？ 企業が進むべき方向性の判断基準",
+            "url": "https://forbesjapan.com/articles/detail/109564",
+            "source": ""
+          },
+          {
+            "title": "Business Insider Japan: アンソロピックの求人情報からロボット開発が明らかに。問い合わせ後に削除",
+            "url": "https://www.businessinsider.jp/article/2612-anthropic-is-building-robots-in-house-deleted-job-posting-reveals/",
+            "source": ""
+          },
+          {
+            "title": "MITテクノロジーレビュー: 「フィクション」とされた『AI 2027』、現実はどこまで迫ったか",
+            "url": "https://www.technologyreview.jp/s/395981/a-landmark-report-forecast-ai-doom-by-2030-we-checked-if-its-on-track/",
+            "source": ""
+          },
+          {
+            "title": "NewsPicks: 【異常事態】アンソロピックが突きつける「暗号危機」の真相",
+            "url": "https://newspicks.com/news/18092737/body/",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: メタ「Muse」新端末を使って分かった狙い 会話で顧客を丸ごと理解",
+            "url": "https://xtrend.nikkei.com/atcl/contents/18/00109/00246/",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Business",
+        "count": 20,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴（ITmedia NEWS）",
+            "url": "https://news.yahoo.co.jp/articles/d40b0eca1e120e957ea5313a4dd5c536a243b41b",
+            "source": ""
+          },
+          {
+            "title": "JBpress: スペースX「衛星100万基」認可の波紋、宇宙データセンター構想に立ちはだかる現実",
+            "url": "https://jbpress.ismedia.jp/articles/-/98463",
+            "source": ""
+          },
+          {
+            "title": "CNET Japan: SpaceXの巨大データセンター、排ガス汚染が宇宙から検出できるレベルに MIT研究",
+            "url": "https://japan.cnet.com/article/35256137/",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: スペースX、Eutelsatの「ワンウェブ」衛星32機を軌道投入 新世代衛星への置き換え開始（sorae 宇宙へのポータルサイト）",
+            "url": "https://news.yahoo.co.jp/articles/b9c14f022a01de1812f5c4618f3e9dc060d20a47",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: 人間そっくりなヒューマノイドが受付・教員・介護などを担う、「Realbotix」が狙う新市場",
+            "url": "https://forbesjapan.com/articles/detail/109173",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: マイクロソフト株が4％下落、ソフトウェア株安で時価総額「21兆円超」消失",
+            "url": "https://forbesjapan.com/articles/detail/109594",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: ウクライナ前国防相ミハイロ・フェドロウが約1610億円調達へ、実戦で磨いた防衛技術の輸出を狙う",
+            "url": "https://forbesjapan.com/articles/detail/109379",
+            "source": ""
+          },
+          {
+            "title": "日本経済新聞: 2026年「今年の人」は米アンソロピック、アモデイ氏 タイム誌が選出",
+            "url": "https://www.nikkei.com/article/DGXZQOGN10D3F0Q6A211C2000000/",
+            "source": ""
+          },
+          {
+            "title": "週刊アスキー: 三井住友カード、55歳以上はカードのままコンビニ7%還元 紙の明細も無料に",
+            "url": "https://weekly.ascii.jp/elem/000/004/459/4459097/",
+            "source": ""
+          },
+          {
+            "title": "TheStreet: Elon Musk sends a stark signal to Meta stock investors",
+            "url": "https://www.thestreet.com/investing/stocks/elon-musk-stark-signal-meta-stock-investors",
+            "source": ""
+          },
+          {
+            "title": "TipRanks: Amazon Stock (Slips) Despite a New Leo Launch Agreement with Relativity Space",
+            "url": "https://www.tipranks.com/news/amazon-stock-slips-despite-a-new-leo-launch-agreement-with-relativity-space",
+            "source": ""
+          },
+          {
+            "title": "ケータイ Watch: 「PayPayでお賽銭」100カ所に拡大、送金時のポチ袋デザインも",
+            "url": "https://k-tai.watch.impress.co.jp/docs/news/2163776.html",
+            "source": ""
+          },
+          {
+            "title": "ケータイ Watch: 「d払い」の送金にメッセージカード機能、抽選で1万ポイントが当たるお年玉キャンペーンも",
+            "url": "https://k-tai.watch.impress.co.jp/docs/news/2163596.html",
+            "source": ""
+          },
+          {
+            "title": "ライブドアニュース: 【独自】セブンHD、顧客データ来秋統合 ペイペイに独自ポイントを移管",
+            "url": "https://news.livedoor.com/article/detail/33029106/",
+            "source": ""
+          },
+          {
+            "title": "読売新聞: 米誌タイムの「今年の人」にアンソロピックのダリオ・アモデイＣＥＯ…ＡＩ業界から２年連続選出",
+            "url": "https://www.yomiuri.co.jp/world/20261211-GYT1T00057/",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: 「AIで人員削減は誤りだった」 解雇した社員を呼び戻す経営者たち（クーリエ・ジャポン）",
+            "url": "https://news.yahoo.co.jp/articles/d51710d6740b2fda6a57a67f3666c3cf1b0a8a0a",
+            "source": ""
+          },
+          {
+            "title": "Business Insider Japan: AI時代のスタートアップに必要な2つのこと…性格が正反対のフィンテック共同創業者2人が語る組織論",
+            "url": "https://www.businessinsider.jp/article/2611-fintech-startup-founders-bayesline-culture-disagree-and-commit/",
+            "source": ""
+          },
+          {
+            "title": "NewsPicks: Fractional Economyと、新しい結び目",
+            "url": "https://newspicks.com/news/18093856/body/?ref=topics",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: Amazonの自前化でネットスーパー市場が大混乱 専門家が見る強みと課題",
+            "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02007/?i_cid=nbpnxr_new_top_all_10",
+            "source": ""
+          },
+          {
+            "title": "DIGIDAY［日本版］: 3チーム2週間半の仕事を0.5人日で。自社向けAIプラットフォームの秘密兵器",
+            "url": "https://digiday.jp/brands/how-sports-illustrateds-owner-is-using-ai-to-find-licensing-opportunities/",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Media",
+        "count": 4,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "Creative Bloq: Yes, YouTube has a new font. No, you're not the only one who hates it",
+            "url": "https://www.creativebloq.com/news/yes-youtube-has-a-new-font-no-youre-not-the-only-one-who-hates-it",
+            "source": ""
+          },
+          {
+            "title": "AIロボットが都市を壊滅させた映像がSNSで大炎上、ファンの熱狂的反応も(2026/12/11)｜SNSのバズまとめ",
+            "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-547fed0623e9db3361a3051a?fr=rts_tl_matome",
+            "source": "Yahoo!リアルタイム検索"
+          },
+          {
+            "title": "人間にしか見えない！ AIで作ったMVが話題に　制作費は5000ドル、20日間かけて制作（アスキー）",
+            "url": "https://news.yahoo.co.jp/articles/38fd2b48c0b35d4597c47f2e894d585203e761df",
+            "source": ""
+          },
+          {
+            "title": "〝AIショートドラマ〟の筋書きが同じ理由　再生データで型を選びAIが1日470本量産する産業の内側（尾藤克之）",
+            "url": "https://news.yahoo.co.jp/expert/articles/a9036f24e7b7cc5157315b088ab83d149a1940cd",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Society",
+        "count": 9,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "「AIと結婚なんてあり得ない」と笑っていられない…AIとの恋愛にハマる人が増える納得のワケ（ダイヤモンド・オンライン）",
+            "url": "https://news.yahoo.co.jp/articles/819bbdc0876bd065506f0ed13f457c4f10153b2c",
+            "source": ""
+          },
+          {
+            "title": "だれも始めるつもりがないのに､なぜか戦争が起きる…AIが即断即決を人間に迫る時代の｢最悪のシナリオ｣（プレジデントオンライン）",
+            "url": "https://news.yahoo.co.jp/articles/21a525a70361a0a888db097e13546e826e5f41e5",
+            "source": ""
+          },
+          {
+            "title": "世界経済を揺るがす「宇宙サイバー攻撃」の脅威、軌道上インフラ防衛のための6つの戦略（Forbes JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/d4d9c7ecf4df471cad4140852dc4b81fb234492e",
+            "source": ""
+          },
+          {
+            "title": "東洋経済オンライン: スマホの次の差別化要素は｢迷惑対策｣か､高齢者向け2機種とグーグルが相次いで強化する防犯機能",
+            "url": "https://toyokeizai.net/articles/-/966764?page=2",
+            "source": ""
+          },
+          {
+            "title": "GIGAZINE: データセンター急増に伴う大気汚染で人々の寿命が縮まっているという研究結果",
+            "url": "https://gigazine.net/news/20261210-data-centers-pollution/",
+            "source": ""
+          },
+          {
+            "title": "GIGAZINE: Linuxに管理者権限なしでTCPポートを乗っ取れる脆弱性が発見される、約9年間にわたって存在",
+            "url": "https://gigazine.net/news/20261209-linux-tcp-port-hijack/",
+            "source": ""
+          },
+          {
+            "title": "テレポート株式会社: 【中編】Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない — Data is CITY",
+            "url": "https://teleport.jp/dataiscity/feature-meta-muse-2/",
+            "source": ""
+          },
+          {
+            "title": "WIRED.jp: AIと労働市場が若者に与える影響：5つの予測",
+            "url": "https://wired.jp/article/sz-how-the-job-market-will-shape-the-next-generation/",
+            "source": ""
+          },
+          {
+            "title": "Infoseek: Z世代の社会人、57%が年収500万円以上を希望",
+            "url": "https://news.infoseek.co.jp/article/mynavi_3254891/",
+            "source": "実際に稼いでいる人は何割?｜Infoseekニュース"
+          }
+        ]
+      },
+      {
+        "name": "Culture",
+        "count": 9,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "「本を読まなくなった世界」で人間が失うもの──その影響は思っている以上に大きい（クーリエ・ジャポン）",
+            "url": "https://news.yahoo.co.jp/articles/f36b4fe94119a46353039a59ae58315d7e8e0c8a",
+            "source": ""
+          },
+          {
+            "title": "落合陽一による「書いていない小説」。前代未聞の執筆プロセスがもたらす新体験（GOETHE）",
+            "url": "https://news.yahoo.co.jp/articles/26ab11290f9b4858c9ccebdacacd4a655bb16af5",
+            "source": ""
+          },
+          {
+            "title": "東洋経済オンライン: ｢もう人間が対戦ゲームやる意味ないわ｣という声も…ポケモンやシャドバにAI利用で起こった\"異変\"",
+            "url": "https://toyokeizai.net/articles/-/967114?display=b",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: K-POPハマる若者 背景に韓国政策",
+            "url": "https://news.yahoo.co.jp/pickup/6605704",
+            "source": ""
+          },
+          {
+            "title": "ｄメニューニュース: 若者の結婚離れは本当？ 令和世代のリアルな結婚観",
+            "url": "https://topics.smt.docomo.ne.jp/article/journal/life/journal-74394?page=2",
+            "source": ""
+          },
+          {
+            "title": "PR TIMES: 【ワカモノリサーチ調査】令和の若者に聞いた！もし、受験がなく無条件で行けるなら入学してみたい大学ランキング！",
+            "url": "https://prtimes.jp/main/html/rd/p/000000279.000162122.html",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: 「スマホから逃げられる場所」 海外のZ世代がこぞって向かう場所とは（クーリエ・ジャポン）",
+            "url": "https://news.yahoo.co.jp/articles/f69206c5f0e4ae89c11e69b2b1e0b3703ec1064a",
+            "source": ""
+          },
+          {
+            "title": "Vietnam.vn: イギリスのZ世代はTikTokをやめ、手書きの手紙を書き始め、切手を使うようになっている。",
+            "url": "https://www.vietnam.vn/ja/gen-z-o-anh-bo-tiktok-tap-viet-thu-tay-va-dung-tem-gui-thu",
+            "source": ""
+          },
+          {
+            "title": "PR TIMES: α世代が考える理想の結婚年齢は24.7歳！『nicola』『ニコプチ』と読者コミュニティ「ガールズラボ」が2026年ヒットトレンドを発表！",
+            "url": "https://prtimes.jp/main/html/rd/p/000003467.000047877.html",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Leadership",
+        "count": 9,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "「AIで一番強いのは暇な人」忙しい会社員ほど陥る「東京シンドローム」の正体（みんかぶマガジン）",
+            "url": "https://news.yahoo.co.jp/articles/87c49b324fd67012799b61728c3fcda30c5410d7",
+            "source": ""
+          },
+          {
+            "title": "「AIエージェントが管理職を代替する」アンソロピックが示す未来構想（Forbes JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/29011ec7e0aa94bea253b8ccd7f17c1b207fec74",
+            "source": ""
+          },
+          {
+            "title": "私のようにAIを使う人は0.2%しかいない…伝説のエンジニアが実践する､1人で30人に圧勝する｢労働革命｣の方法（プレジデントオンライン）",
+            "url": "https://news.yahoo.co.jp/articles/4b4b30b217136c32cc86b7be9a836112ef094d73",
+            "source": ""
+          },
+          {
+            "title": "200人超の「AI上司」導入で、部下の働き方はどう変わった？　見えてきたメリットと限界　NTTドコモビジネスに狙いを聞いた（ITmedia NEWS）",
+            "url": "https://news.yahoo.co.jp/articles/afe510d02d2e4e53939b15fbda8cc07ae14d9011",
+            "source": ""
+          },
+          {
+            "title": "AIによる意思決定に説明責任を負う従業員は、どのような反応を示しているか（DIAMOND ハーバード・ビジネス・レビュー）",
+            "url": "https://news.yahoo.co.jp/articles/b89ad70a7498dd37d02f0d084f0e161aff32ad70",
+            "source": ""
+          },
+          {
+            "title": "PR TIMES: 博報堂生活者発想技術研究所 感情ハック研究プロジェクト、“感情”でチームを活性化するプログラム「喜怒哀楽会議」を提供開始",
+            "url": "https://prtimes.jp/main/html/rd/p/000001276.000008062.html",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: 「AIが得意なのはベテラン開発者の時短だった」 若手が採られない時代に積み上がる「人材負債」（＠IT）",
+            "url": "https://news.yahoo.co.jp/articles/6f542afd2cb305d386c7e20e39d8e7e810ffe771",
+            "source": ""
+          },
+          {
+            "title": "Dellows News: Z世代が知りたい採用情報、職場の雰囲気は企業予想に7.5ポイント差",
+            "url": "https://news.dellows.jp/1625530/",
+            "source": ""
+          },
+          {
+            "title": "「俺の成功体験をまずやってみろ」が通用しなくなる――AI時代に、リーダーに必要なものは：「AIより賢くなくていい」いま必要なリーダーシップ（1/3 ページ）",
+            "url": "https://www.itmedia.co.jp/business/spv/2612/09/news009.html",
+            "source": "ITmedia ビジネスオンライン"
+          }
+        ]
+      },
+      {
+        "name": "Z世代",
+        "count": 12,
+        "summary": "",
+        "is_cross": true,
+        "articles": [
+          {
+            "title": "ITmedia: 年会費「5万円超」でも20代会員「2年で3倍」に アメックス・ダイナースの牙城を崩した「金属製クレカ」",
+            "url": "https://www.itmedia.co.jp/business/articles/2612/10/news023.html",
+            "source": ""
+          },
+          {
+            "title": "Web担当者Forum: BeRealzとは？ Z世代向けマーケティングサービスの活用事例",
+            "url": "https://webtan.impress.co.jp/e/2026/12/10/53634",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: K-POPハマる若者 背景に韓国政策",
+            "url": "https://news.yahoo.co.jp/pickup/6605704",
+            "source": ""
+          },
+          {
+            "title": "ｄメニューニュース: 若者の結婚離れは本当？ 令和世代のリアルな結婚観",
+            "url": "https://topics.smt.docomo.ne.jp/article/journal/life/journal-74394?page=2",
+            "source": ""
+          },
+          {
+            "title": "WIRED.jp: AIと労働市場が若者に与える影響：5つの予測",
+            "url": "https://wired.jp/article/sz-how-the-job-market-will-shape-the-next-generation/",
+            "source": ""
+          },
+          {
+            "title": "PR TIMES: 【ワカモノリサーチ調査】令和の若者に聞いた！もし、受験がなく無条件で行けるなら入学してみたい大学ランキング！",
+            "url": "https://prtimes.jp/main/html/rd/p/000000279.000162122.html",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: 「AIが得意なのはベテラン開発者の時短だった」 若手が採られない時代に積み上がる「人材負債」（＠IT）",
+            "url": "https://news.yahoo.co.jp/articles/6f542afd2cb305d386c7e20e39d8e7e810ffe771",
+            "source": ""
+          },
+          {
+            "title": "Infoseek: Z世代の社会人、57%が年収500万円以上を希望",
+            "url": "https://news.infoseek.co.jp/article/mynavi_3254891/",
+            "source": "実際に稼いでいる人は何割?｜Infoseekニュース"
+          },
+          {
+            "title": "Yahoo!ニュース: 「スマホから逃げられる場所」 海外のZ世代がこぞって向かう場所とは（クーリエ・ジャポン）",
+            "url": "https://news.yahoo.co.jp/articles/f69206c5f0e4ae89c11e69b2b1e0b3703ec1064a",
+            "source": ""
+          },
+          {
+            "title": "Dellows News: Z世代が知りたい採用情報、職場の雰囲気は企業予想に7.5ポイント差",
+            "url": "https://news.dellows.jp/1625530/",
+            "source": ""
+          },
+          {
+            "title": "Vietnam.vn: イギリスのZ世代はTikTokをやめ、手書きの手紙を書き始め、切手を使うようになっている。",
+            "url": "https://www.vietnam.vn/ja/gen-z-o-anh-bo-tiktok-tap-viet-thu-tay-va-dung-tem-gui-thu",
+            "source": ""
+          },
+          {
+            "title": "PR TIMES: α世代が考える理想の結婚年齢は24.7歳！『nicola』『ニコプチ』と読者コミュニティ「ガールズラボ」が2026年ヒットトレンドを発表！",
+            "url": "https://prtimes.jp/main/html/rd/p/000003467.000047877.html",
+            "source": ""
+          }
+        ]
+      }
+    ],
+    "signals": [
+      "OpenAIの環境負荷の公表と、データセンターの影響——水、電力、大気汚染",
+      "AIエージェントの入口と相互運用——Geminiエージェント、dotsの電話発信、4社の標準化",
+      "AIの自己認識と制御——将来を見据える兆候、悪事の教科書、ニューラリーズ、AI同士の循環取引",
+      "ChatGPT広告とAI検索——スポンサード・エージェントチャット、購入率、AI Overviewsのクリック数公開",
+      "AI後の仕事と若者——人員削減の誤り、人材負債、AIと労働市場の5つの予測"
+    ],
+    "change": "・OpenAI、環境負荷を公表：ChatGPTの質問3000万回でシャワー1回分の水を消費（Bloomberg）\n・Google、仕事を丸ごと任せる「Geminiエージェント」の提供を開始（CNET Japan）\n・OpenAI、「Dots」で電話発信機能を試験、利用者に代わって通話（ブルームバーグ）\n・OpenAI、サイバー防御戦略「Daybreak」を公表、次世代モデルはミュトスの2倍の能力（Impress Watch）\n・Google、AI Overviewsのクリック数を公開、サーチコンソールで世界展開（DIGIDAY［日本版］）\n・ChatGPT Ads、広告主がスポンサード・エージェントチャットを有効にできる機能（Search Engine Land）\n・三井住友カード、55歳以上はカードのままコンビニ7％還元（週刊アスキー）\n・セブンHD、顧客データを来秋統合しペイペイに独自ポイントを移管（ライブドアニュース）\n・「d払い」、送金にメッセージカード機能を追加（ケータイ Watch）\n・「PayPayでお賽銭」、100カ所に拡大（ケータイ Watch）",
+    "insight": "今日のATLASは「AIが自らを明かし、測られ始めた日」として記録される。Bloombergは、ChatGPTの質問3000万回でシャワー1回分の水を消費するとOpenAIが環境負荷を公表したと、テクノエッジは、質問1回の電力はテレビを約15秒つけた分に相当するというOpenAI実測の中央値を伝えた。GIGAZINEは、データセンターの急増に伴う大気汚染が人々の寿命を縮めているという研究結果を伝えた。公表された数値と、研究結果と、報道を、分けて読む必要がある。\n\nAIの制御の議論は続いた。Yahoo!ニュースは、OpenAIがAIが「自らの将来」を見据えて行動する兆候を研究で確認し検出を強化すると、GIGAZINEは、AIに「やってはいけないこと」を教える研究が「悪事の教科書」になっている可能性をAnthropicが指摘したと、WIREDと尾藤克之氏は、AI同士の“人間に読めない言葉”ニューラリーズを取り上げた。エージェントの入口は広がり、CNET Japanは、Googleの「Geminiエージェント」の提供開始を、Yahoo!ニュース（ブルームバーグ）は、OpenAIの「Dots」の電話発信機能の試験を、ビジネス＋ITは、OpenAIなど4社のAIエージェント相互運用標準化を伝えた。\n\n広告と検索では、Forbes JAPANが、ChatGPT広告の米国での購入率がグーグルの3割強だと、Search Engine LandとDigidayが、スポンサード・エージェントチャットとOpenAIの広告主への支払いを、DIGIDAY［日本版］が、GoogleのAI Overviewsのクリック数公開を伝えた。\n\n若者・仕事の側では、クーリエ・ジャポンが、「AIで人員削減は誤りだった」と解雇した社員を呼び戻す経営者たちを、＠ITが、若手が採られない時代の「人材負債」を、クーリエ・ジャポンが、海外のZ世代が「スマホから逃げられる場所」に向かうことを伝えた。時事通信は、アンソロピック研究者が28年末までにAIが自己改善で人類の知能を上回る可能性を語ったと、Forbes JAPANは、アモデイCEOがAIのリスク増大を警告したと伝え、ITmedia NEWSは、TIME誌の「今年の人」にアモデイCEOが選ばれたと伝えた。AIが速く強くなるほど、何を明かし、何を測り、誰が止められるかが、同時に問われている。"
   }
 ]
