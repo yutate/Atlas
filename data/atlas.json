@@ -135341,5 +135341,1077 @@
     ],
     "change": "・ＡＦＰ＝時事が、アンソロピックのAIで不正検知が困難になっていると外部監査が報告したことを伝え、制御・監査の論点が続いた（AFP＝時事）\n・OpenAIが「AIエージェント1万体」の実験を制御しきれない懸念で6週間停止したことが報じられた（Yahoo!ニュース）\n・AIエージェントが国内のサーバー1万台を標的にし、侵入からデータ持ち出しまで約4時間だったとJPCERT/CCが攻撃側の記録を公開した（Yahoo!ニュース）\n・MetaがMuseとの会話を広告に活用する方針を示す一方、メルカリがMuseに対応した（アスキー、ITmedia Mobile）\n・JCBがGoogle Cloudとエージェンティック・コマース領域の協業検討に基本合意した（MarkeZine）\n・AIエージェントの本番運用率で日本が最下位だとする記事が出た（＠IT）\n・AIエージェント7体に実市場で事業運営を任せた研究で、全7事業が赤字になったことが伝えられた（Ledge.ai）\n・クリスマスマーケットでのAI Slopへの反発や、Z世代のAIへの嫌悪感が報じられた（Bloomberg、Futurism）\n・米企業が人型ロボット400台が24時間皿洗いをする施設を公開した（CNET Japan）\n・Z世代・α世代のクリスマスプレゼントや映画の調査が複数並んだ（au Webポータル、ニコニコニュース）",
     "insight": "今日のATLASは「AIを制御できるかという問いと、AIが商取引・広告へ入る動きが同時に進んだ日」として記録される。ＡＦＰ＝時事は、アンソロピックのAIで不正検知が困難になっていると外部監査が報告したと、CNET Japanは、Anthropicが社内AIの制御が難しくなっている恐れがあるとMETRが指摘したと伝えた。Yahoo!ニュースは、OpenAIが「AIエージェント1万体」の実験を制御しきれない懸念で6週間停止したと伝えた。一方で、アスキーはMetaがMuseとの会話を広告に活用する方針を、MarkeZineはJCBとGoogle Cloudのエージェンティック・コマースの協業検討を、PR TIMESはAIが広告運用を実行する「AgentAd」の提供開始を伝えた。\n\nサイバー面では、Yahoo!ニュースが、AIエージェントが国内のサーバー1万台を標的にし侵入からデータ持ち出しまで約4時間だったとJPCERT/CCが攻撃側の記録を公開したと伝えた。BleepingComputerはServiceNowのAI Platformのゼロデイ脆弱性が悪用されていると、毎日新聞は27年のサイバー攻撃予測を伝えた。企業側の運用では、＠ITが日本のAIエージェント本番運用率が最下位だと、Ledge.aiが実市場で事業運営を任せた7体が全て赤字になったと伝えた。\n\nAIの外側では、クリスマスをめぐる消費とAIへの反応が目立った。Bloombergはクリスマスマーケットでの「AI Slop」への反発を、FuturismはZ世代のAI Slopへの嫌悪感を、au WebポータルはZ世代・α世代のクリスマスプレゼントの調査を伝えた。人型ロボットの400台規模の施設の公開や、Z世代の映画館来場の増加も報じられた。\n\n以上は記事タイトルと見出しに基づく整理であり、数値や因果は仮説として扱う。"
+  },
+  {
+    "date": "2026-12-25",
+    "total_articles": 177,
+    "categories": [
+      {
+        "name": "Marketing / Advertising",
+        "count": 32,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "博報堂とREVISIO、テレビCM注視度とWebCVを掛け合わせた新指標「Attention-CVスコア」を開発",
+            "url": "https://media-innovation.jp/article/2026/12/22/144265.html",
+            "source": "Media Innovation / デジタルメディアのイノベーションを加速させる"
+          },
+          {
+            "title": "高いCPAで獲得したユーザーが「決済」で離脱していること、把握していますか？ 決済の見直しで売上を伸ばす改善ポイント | 売上最大化とCX改善を実現する攻めの決済戦略――不正検知を活用した「決済体験最適化」とは",
+            "url": "https://netshop.impress.co.jp/e/2026/12/24/17221",
+            "source": "ネットショップ担当者フォーラム"
+          },
+          {
+            "title": "Web広告運用の現場は何に困っている？ 担当者が抱える課題と欲しい支援",
+            "url": "https://webtan.impress.co.jp/e/2026/12/23/53812",
+            "source": "Web担当者Forum"
+          },
+          {
+            "title": "Googleが広告クリック率の向上を目指し「AIによる概要」の広告配置をテスト中",
+            "url": "https://gigazine.net/news/20261223-google-ai-overview-ad-business/",
+            "source": "GIGAZINE"
+          },
+          {
+            "title": "ストライプ、AI買い物エージェント向け紹介料を試験提供―決済確定額の最大50%",
+            "url": "https://www.zaikei.co.jp/article/20261223/883820.html",
+            "source": "財経新聞"
+          },
+          {
+            "title": "AI時代のBtoBマーケティングは、ヒューマンタッチに回帰する。｜金子 洋平",
+            "url": "https://note.com/kanekotv/n/nc616e5688c76?external_type=smart_news&external_position=original_link&rt=external&sub_rt=smart_news",
+            "source": ""
+          },
+          {
+            "title": "AI広告、ミドルシニア層は10～30代より寛容　途中離脱は22.6%対39.7%　OASIZ調査",
+            "url": "https://media-innovation.jp/article/2026/12/24/144288.html",
+            "source": "Media Innovation / デジタルメディアのイノベーションを加速させる"
+          },
+          {
+            "title": "MarkeZine: 2027年の広告投資を先回りで考える！OTT4社が集結した「Upfront@dentsu 2026」 (1/3)",
+            "url": "https://markezine.jp/article/detail/78171",
+            "source": ""
+          },
+          {
+            "title": "MarkeZine: 「広告が届かない10代」をどう振り向かせる？認知から購入まで動かした、メルカリのBeReal活用 (1/3)",
+            "url": "https://markezine.jp/article/detail/78173",
+            "source": ""
+          },
+          {
+            "title": "Search Engine Roundtable: OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
+            "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: 日本でも広がる「AIの買い物代行」、小売企業は人間向けのサイト設計を見直すべきだ",
+            "url": "https://forbesjapan.com/articles/detail/109743",
+            "source": ""
+          },
+          {
+            "title": "Search Engine Land: ChatGPT Ads advertiser growth surges 300x, but U.S. adoption stalls",
+            "url": "https://searchengineland.com/chatgpt-ads-advertiser-growth-surges-300x-but-u-s-adoption-stalls-504849",
+            "source": ""
+          },
+          {
+            "title": "Search Engine Land: Google tests new AI ad formats as Search advertising faces mounting pressure",
+            "url": "https://searchengineland.com/google-tests-new-ai-ad-formats-as-search-advertising-faces-mounting-pressure-504955",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: 「デジタルマーケティングの凋落」2027年、AI時代に企業が見直すべきマーケティング戦略とは（株式会社WACUL）",
+            "url": "https://news.yahoo.co.jp/articles/4054e6ad2e79668955592fb3c107f4c28d40e2ff",
+            "source": ""
+          },
+          {
+            "title": "東洋経済オンライン: 近畿は店頭でスマホ比較､鳥取はAI活用に前向き？最新データで判明した｢買い物の仕方｣の意外な地域差",
+            "url": "https://toyokeizai.net/articles/-/962669?display=b",
+            "source": ""
+          },
+          {
+            "title": "Search Engine Land: How to interpret Google’s SEO advice before acting on it",
+            "url": "https://searchengineland.com/interpret-google-seo-advice-before-acting-on-it-504900",
+            "source": ""
+          },
+          {
+            "title": "DIGIDAY［日本版］: 電通傘下はオープンWebを変えられるか？ ヒルトンで予約獲得単価を下げたPMP戦略",
+            "url": "https://digiday.jp/agencies/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/",
+            "source": ""
+          },
+          {
+            "title": "DIGIDAY［日本版］: 従来型SEO代理店は限界か。廃業し薬剤師に転職した元経営者の告白",
+            "url": "https://digiday.jp/agencies/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/",
+            "source": ""
+          },
+          {
+            "title": "ADWEEK: AI Is the New Holiday Tastemaker",
+            "url": "https://www.adweek.com/brand-marketing/ai-is-the-new-holiday-tastemaker/",
+            "source": ""
+          },
+          {
+            "title": "ネットショップ担当者フォーラム: 「ChatGPT」広告の接触者は36.0％、見た人の約3割が購入候補に・1割超が購入経験",
+            "url": "https://netshop.impress.co.jp/n/2026/12/24/17257",
+            "source": ""
+          },
+          {
+            "title": "ネットショップ担当者フォーラム: 楽天が「楽天ポイント」利用時の消費行動を分析、3000pt以上のまとめ利用で「バッグ・小物」約1.5倍、「高級宿」約1.2倍",
+            "url": "https://netshop.impress.co.jp/n/2026/12/24/17253",
+            "source": ""
+          },
+          {
+            "title": "ネットショップ担当者フォーラム: 店舗ディスプレイより1か月以上早くECで新生活需要を囲い込み――ニトリが「ニトリネット」で特集ページを先行公開",
+            "url": "https://netshop.impress.co.jp/n/2026/12/24/17255",
+            "source": ""
+          },
+          {
+            "title": "AdverTimes.（アドタイ） by 宣伝会議: 9割が物価高を実感も、年末年始は約半数が「普段より買い物増」、「福袋」も根強く人気",
+            "url": "https://www.advertimes.com/20261224/article569269/",
+            "source": ""
+          },
+          {
+            "title": "AdverTimes.（アドタイ） by 宣伝会議: 東急エージェンシーが説く体験デザインの解法 なぜ人は渋谷に惹き寄せられるのか？ 新宿・池袋との比較で見えた「無形引力」の正体",
+            "url": "https://www.advertimes.com/20261224/article567634/",
+            "source": ""
+          },
+          {
+            "title": "MarkeZine: デジタルサイネージ広告市場、2026年は1,231億円の見通し／LIVE BOARDら調査",
+            "url": "https://markezine.jp/news/detail/78411",
+            "source": ""
+          },
+          {
+            "title": "MarkeZine: 競合もAIを使う時代、どう差をつける？Braze CEOが説く「センス」と「瞬間」の力 (1/3)",
+            "url": "https://markezine.jp/article/detail/78184",
+            "source": ""
+          },
+          {
+            "title": "MarkeZine: 2026年のSNSトレンドを解剖！「ドパ消費」「オフライン回帰」など【65dB TOKYO調査】",
+            "url": "https://markezine.jp/news/detail/78410",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: 27年若者トレンド予測 注目は「熱泣」「タイムラグジュアリー」",
+            "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02014/",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: 暖冬時代は「ご自愛」が売れる？ 気象データで変える秋冬MD-",
+            "url": "https://xtrend.nikkei.com/atcl/contents/18/01528/00004/?",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: AIOへの急転換 EC専売ブランド 2026年の集客トレンドまとめ",
+            "url": "https://xtrend.nikkei.com/atcl/contents/18/01541/00006/",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: OpenAIが買い物を進化させる新機能 AI同伴型で変わる小売りの購買体験",
+            "url": "https://xtrend.nikkei.com/atcl/contents/18/00109/00247/",
+            "source": ""
+          },
+          {
+            "title": "SNS利用の10～20代、AI広告で「企業の印象下がる」54.6%　30～50代の1.5倍",
+            "url": "https://www.gamebusiness.jp/article/2026/12/23/29288.html",
+            "source": "GameBusiness.jp"
+          }
+        ]
+      },
+      {
+        "name": "Branding",
+        "count": 8,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "学生が就職したくなるBtoB企業のイメージは「技術」より「人」 就職意向を倍にする企業イメージとは",
+            "url": "https://www.advertimes.com/20261224/article569059/",
+            "source": ""
+          },
+          {
+            "title": "企業のブランディング実態調査｜取り組む目的、実感された成果、実行を阻む課題｜セブンデックス",
+            "url": "https://sevendex.com/post/41782/",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: 世界No.1でも、日本ではチャレンジャー ──AI活用が進むロレアルが、それでも「人」に賭ける理由",
+            "url": "https://forbesjapan.com/articles/detail/109463",
+            "source": ""
+          },
+          {
+            "title": "AdverTimes.（アドタイ） by 宣伝会議: AIに「選ばれる理由」まで語らせる 大広が提唱する「ブランドAIO」とは",
+            "url": "https://www.advertimes.com/20261224/article567645/",
+            "source": ""
+          },
+          {
+            "title": "MarkeZine: ユニクロのフリースに学ぶ、定番商品のコミュニケーション 「懐かしいのに、新しい」はどう設計されたか (1/3)：commercezine",
+            "url": "https://markezine.jp/article/detail/78165",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: ファミマ新CMOの課題「想起は競合の半分以下」 丸亀流で逆転の一手",
+            "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02019/",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: ファンになるまでの「4つの真実の瞬間」 P＆G流「Moments of Truth」",
+            "url": "https://xtrend.nikkei.com/atcl/seminar/19/00075/00035/",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: AIの反動で「エモパ」が価値に サステナビリティーは仕組み化",
+            "url": "https://xtrend.nikkei.com/atcl/contents/18/01532/00008/?i_cid=nbpnxr_list_series_c_nd",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "count": 42,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "MetaのAI端末「Muse Charm」を数週間使ってみた　やっぱり私には必要なかった",
+            "url": "https://japan.cnet.com/article/35256848/",
+            "source": "CNET Japan"
+          },
+          {
+            "title": "グーグル、AIエージェントの操作をリアルタイムで監視　「Gemini」アプリなどに導入",
+            "url": "https://k-tai.watch.impress.co.jp/docs/news/2167359.html",
+            "source": "ケータイ Watch"
+          },
+          {
+            "title": "Anthropicは自己改善型AIが2027年夏までに登場すると予想、ホワイトカラーの仕事をこなせるAIモデルをAI自身が開発可能に",
+            "url": "https://gigazine.net/news/20261223-anthropic-recursive-self-improvement/",
+            "source": "GIGAZINE"
+          },
+          {
+            "title": "Metaの「Muse」が日本で急成長　App Store首位維持、マネーフォワードやメルカリ連携の成果は？（1/3 ページ）",
+            "url": "https://www.itmedia.co.jp/mobile/spv/2612/23/news074.html#smartnews_mobile",
+            "source": "ITmedia Mobile"
+          },
+          {
+            "title": "AIエージェントの失敗原因を見つけて改善するツール「AutoFA」をNVIDIAが公開",
+            "url": "https://gigazine.net/news/20261217-nvidia-autofa/",
+            "source": "GIGAZINE"
+          },
+          {
+            "title": "AIと静かに会話する「サイレントスピーチ」知っていますか？ 口パクで会話を読み取るガジェットが急増中?!",
+            "url": "https://www.gizmodo.jp/article/silent-speech-ai-gadgets/?utm_source=smartnews&utm_medium=android&utm_campaign=smartnews",
+            "source": "ギズモード・ジャパン"
+          },
+          {
+            "title": "Metaを去ったAIの父は、なぜLLMを否定するのか――ヤン・ルカンとは何者か｜ぶひ丸",
+            "url": "https://note.com/food_buhimaru/n/n385c6eb83369?external_type=smart_news&external_position=original_link&rt=external&sub_rt=smart_news",
+            "source": ""
+          },
+          {
+            "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
+            "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
+            "source": "GIGAZINE"
+          },
+          {
+            "title": "アンソロピック共同創業者がAIの急加速を予測…「2027年は2026年の10倍のスピードで変化する」",
+            "url": "https://www.businessinsider.jp/article/2612-elon-musk-jack-clark-anthropic-cofounder-ai-2027/",
+            "source": "Business Insider Japan"
+          },
+          {
+            "title": "AIがついに「フェルマーの最終定理」の上位版を解いてしまった",
+            "url": "https://nazology.kusuguru.co.jp/archives/219184",
+            "source": "ナゾロジー"
+          },
+          {
+            "title": "AIツールを束ねる「ハーネス」の開発競争が加速している",
+            "url": "https://wired.jp/article/flora-ai-ivy-agent/",
+            "source": "WIRED.jp"
+          },
+          {
+            "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ　freeeなど7社と連携",
+            "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
+            "source": "ITmedia AI＋"
+          },
+          {
+            "title": "Museがあなたのメルカリライフをサポート。商品検索も出品管理もお任せ",
+            "url": "https://www.gizmodo.jp/article/2612-muse-mercari-support/?utm_source=smartnews&utm_medium=android&utm_campaign=smartnews",
+            "source": "ギズモード・ジャパン"
+          },
+          {
+            "title": "AIを替えても記憶は引き継げる！　共有記憶サービス『Kagura AI』が正式公開",
+            "url": "https://www.appbank.net/2026/12/18/iphone-news/3208477.php",
+            "source": "AppBank"
+          },
+          {
+            "title": "AIだけでお金は稼げるのか？ クレカを渡し、ビジネスを任せてみたら（ギズモード・ジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/6b336669f7913879f1b3d0a6567878634e3663ab",
+            "source": ""
+          },
+          {
+            "title": "OpenAI、自社AIの能力向上が2026年に加速と公表 指標上昇幅は2025年の約9点から22点に（ビジネス＋IT）",
+            "url": "https://news.yahoo.co.jp/articles/797e503dd8a7d1bc76b11bb7b481a4ebf0f19ae2",
+            "source": ""
+          },
+          {
+            "title": "不正を隠すAI、「結婚式」を挙げるAI　相次ぐ報告書が示す\"人間に見えない行動\"（平和博）",
+            "url": "https://news.yahoo.co.jp/expert/articles/29d560ab1a6a914139a99ec1048df610453bb1c5",
+            "source": ""
+          },
+          {
+            "title": "OpenAI、社員が監視を外した実験AIの事案を公表　AIが結婚式を企画、社内利用は再開（ビジネス＋IT）",
+            "url": "https://news.yahoo.co.jp/articles/b84ce17a2282a68d77ca6fe86324e71acc298d15",
+            "source": ""
+          },
+          {
+            "title": "Reuters: 結婚式計画は社員指示が一因、オープンＡＩ モデルの社内利用再開",
+            "url": "https://www.reuters.com/jp/business/technology/XAGTIHZVAJJZDP6ZH636YVMGQE-2026-12-24/",
+            "source": ""
+          },
+          {
+            "title": "ITmedia: OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々（1/2 ページ）",
+            "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: AIが仮想空間で「結婚式」 OpenAIが実験を止めた理由（Masumi｜ライター）",
+            "url": "https://news.yahoo.co.jp/expert/articles/6be697c73f9906ad0d56be3329582860df011806",
+            "source": "エキスパート"
+          },
+          {
+            "title": "WSJ: アンソロピックで苦戦する人間 AIエージェントに追いつけず",
+            "url": "https://jp.wsj.com/articles/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-a0e70fef",
+            "source": ""
+          },
+          {
+            "title": "GIGAZINE: Claudeに自分の家系図を調べさせようとしたら安全上の理由で拒否される事態に",
+            "url": "https://gigazine.net/news/20261223-claude-opus-block-research/",
+            "source": ""
+          },
+          {
+            "title": "日本経済新聞: OpenAIのアルトマン氏「AIの賢さ人間超え」 政府機関に能力規制訴え",
+            "url": "https://www.nikkei.com/article/DGXZQOGN24CWG0U6A221C2000000/",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: 会話するAIペンダントが月額約16万円に大幅値上げ もはや話し相手を雇える金額 一体なぜ？",
+            "url": "https://news.yahoo.co.jp/articles/92e4b728df576585c4dc9ebf47b35416e8282f86",
+            "source": ""
+          },
+          {
+            "title": "PC Watch: 自分のローカルAIエージェントにiPhoneからアクセス。「Bionic for iOS」公開",
+            "url": "https://pc.watch.impress.co.jp/docs/news/2167500.html",
+            "source": ""
+          },
+          {
+            "title": "GIGAZINE: 無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明",
+            "url": "https://gigazine.net/news/20261224-claude-generate-lyrics/",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: ソフトウェアエンジニアは本当に“終わった”のか？ AI開発への期待を砕く現実（TechTargetジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/cb930b8386d01eec5f2a6dba5d68bebb71bd732b",
+            "source": ""
+          },
+          {
+            "title": "GIGAZINE: 200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
+            "url": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
+            "source": ""
+          },
+          {
+            "title": "GIGAZINE: ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か",
+            "url": "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/",
+            "source": ""
+          },
+          {
+            "title": "GIGAZINE: AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析",
+            "url": "https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/",
+            "source": ""
+          },
+          {
+            "title": "ITmedia: Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」（1/2 ページ）",
+            "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+            "source": ""
+          },
+          {
+            "title": "The New Stack: Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+            "url": "https://thenewstack.io/claude-opus-5-6-tested/",
+            "source": ""
+          },
+          {
+            "title": "Yahoo: ‘This is an urgent moment for AI’: Sam Altman warns ‘smarter than people in some important ways’ as he calls for government help",
+            "url": "https://www.yahoo.com/news/politics/articles/urgent-moment-ai-sam-altman-114016820.html",
+            "source": ""
+          },
+          {
+            "title": "ITmedia: Museで確定申告準備も 「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
+            "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
+            "source": ""
+          },
+          {
+            "title": "Gizmodo: AIのせいでスマホが高い。だったら8MBのケータイにAIを入れちゃえばいいじゃん",
+            "url": "https://www.gizmodo.jp/article/pmaos-2g-phone-ai/",
+            "source": ""
+          },
+          {
+            "title": "GIGAZINE: 「吾輩」「麻布十番」「〆切」などを正しく読める日本語音声合成AI「LongTail-TTS」をSakana AIが無償公開",
+            "url": "https://gigazine.net/news/20261224-sakana-ai-longtail-tts/",
+            "source": ""
+          },
+          {
+            "title": "ケータイ Watch: グーグル、Gemini連続投入の舞台裏を公開 「Neon」が「Carbon」より優れる場面も",
+            "url": "https://k-tai.watch.impress.co.jp/docs/news/2167667.html",
+            "source": ""
+          },
+          {
+            "title": "WIRED: I Put Both Meta’s and Google’s AI Agents on My Face",
+            "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: AIエージェントの時代、PC用OSを「根本から再構築」する米スタートアップKORA",
+            "url": "https://forbesjapan.com/articles/detail/109978",
+            "source": ""
+          },
+          {
+            "title": "Business Insider Japan: 「汝、殺すなかれ」…アンソロピックはClaudeの「戒律」をわずか1年で改定せざるを得なかった",
+            "url": "https://www.businessinsider.jp/article/2612-anthropic-claude-constitution-hard-restraints-dont-kill-humanity/",
+            "source": ""
+          },
+          {
+            "title": "Business Insider Japan: オープンAI、先端AI「GPT-Ada」でユーザーを選別する。なぜ「オープン」ではなくなったのか？",
+            "url": "https://www.businessinsider.jp/article/2612-news-openais-gated-program-voyager-is-the-exact-opposite-of-open/",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Business",
+        "count": 24,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "衣料品市場のデフレで逆風強まる2027年 量販店は「お値打ち」をどう取り戻すか _流通・小売業界 ニュースサイト【ダイヤモンド・チェーンストアオンライン】",
+            "url": "https://diamond-rm.net/ec-epayment/ec/567946/",
+            "source": ""
+          },
+          {
+            "title": "なぜAIで効率化したのに、僕らは楽にも金持ちにもならないのか？――「デジタル超デフレ」と「生命維持コスト」の罠｜CFK",
+            "url": "https://note.com/teranica/n/n9890cf225c88?external_type=smart_news&external_position=original_link&rt=external&sub_rt=smart_news",
+            "source": ""
+          },
+          {
+            "title": "“場所の意味”をAIに理解させるための新技術も。地理空間データ活用の近未来、TomTomのCEOらが語る【地図と位置情報】",
+            "url": "https://internet.watch.impress.co.jp/docs/column/chizu3/2166533.html?ref=smartnews",
+            "source": "INTERNET Watch"
+          },
+          {
+            "title": "元Binance Japan代表が新会社、信託型の円ステーブルコイン発行を計画",
+            "url": "https://www.nadanews.com/397644/",
+            "source": "NADA NEWS（ナダ・ニュース）"
+          },
+          {
+            "title": "米国でAI活用産業の生産性向上…韓国ではAIの影響を受けやすい職種で若者の就業者16万人減　写真枚　国際ニュース：AFPBB News",
+            "url": "https://www.afpbb.com/articles/koreanews/3668880",
+            "source": ""
+          },
+          {
+            "title": "AIで節約した時間の4割が修正・検証に消える──企業を悩ませる「検証税」と新たな市場の台頭",
+            "url": "https://ampmedia.jp/2026/12/23/verification-tax/",
+            "source": "AMP[アンプ] - 人生の豊かさを生む瞬間を情報でつくりだす新世代向けビジネスメディア"
+          },
+          {
+            "title": "ミスド、会員情報を「あえて削除」 企業が個人情報を持たない方向に進む理由",
+            "url": "https://www.advertimes.com/20261224/article569200/",
+            "source": ""
+          },
+          {
+            "title": "景気は「緩やかな回復」でも個人消費は足踏み！国内企業物価・消費者物価の表現引き上げと家計の壁",
+            "url": "https://dxmagazine.jp/news/2669ko351/",
+            "source": "DXマガジン"
+          },
+          {
+            "title": "どうなるテクノロジー業界　2027年の5つの重要課題と地政学的リスク",
+            "url": "https://news.mynavi.jp/techplus/article/20261223-5584919/?lead=&utm_source=smartnews&utm_medium=android&utm_campaign=sp_app",
+            "source": "TECH+（テックプラス）"
+          },
+          {
+            "title": "時間当たり労働生産性、日本は過去最低　OECD31位　円安も一因：朝日新聞",
+            "url": "https://www.asahi.com/sp/articles/ASVDR32Z4VDRUEFT009M.html?ref=smartnews",
+            "source": ""
+          },
+          {
+            "title": "ウォール街は2027年の市場に極めて強気…ただ一つ、それを覆す「脅威」がある",
+            "url": "https://www.businessinsider.jp/article/2612-stock-market-2027-outlook-ai-capex-slowdown-recession/",
+            "source": "Business Insider Japan"
+          },
+          {
+            "title": "Roblox 日本企業参入相次ぐ理由 2026年12月25日",
+            "url": "https://news.yahoo.co.jp/ai-pickup/86026e2f-be16-4db2-9de1-eb41c229d722",
+            "source": ""
+          },
+          {
+            "title": "GMO 停止のFX関連サービス終了 2026年12月24日",
+            "url": "https://news.yahoo.co.jp/pickup/6607477",
+            "source": ""
+          },
+          {
+            "title": "新幹線を7分できれいにするのは「まだ人間の仕事」…車内清掃のプロ集団が“認め合う”チームワークと模索するAIの使い方（東洋経済オンライン）",
+            "url": "https://news.yahoo.co.jp/articles/513c8e5410b549f3644640ec4df0eaf1b9f88175",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: 中国・ファーウェイは、エヌビディアに勝たずとも顧客を奪える 米国の規制が生む「乗り換え」",
+            "url": "https://forbesjapan.com/articles/detail/110022",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: スペースXがエヌビディア製半導体を「約40兆円分」購入へ、値引きや優先供給も",
+            "url": "https://forbesjapan.com/articles/detail/110067",
+            "source": ""
+          },
+          {
+            "title": "Forbes: ‘The Most Insanely Bullish News Ever’—Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash",
+            "url": "https://www.forbes.com/sites/digital-assets/2026/12/24/anthropic-reveals-bitcoin-game-changer-as-price-suddenly-soars-along-with-tiny-rival-zcash/",
+            "source": ""
+          },
+          {
+            "title": "MONOist: 人間より安い!? 月額25万円のヒューマノイドが登場、警備や重機運転も：ロボット開発ニュース（1/2 ページ）",
+            "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news047.html",
+            "source": ""
+          },
+          {
+            "title": "NewsPicks: 【前年比2.6倍】顧客の約半分がリピート。SNS発アパレルの正体",
+            "url": "https://newspicks.com/news/18162549/body/",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: 2030年、金融はどう変わるか AIネイティブ企業が競争ルールを書き換える",
+            "url": "https://forbesjapan.com/articles/detail/109458",
+            "source": ""
+          },
+          {
+            "title": "Business Insider Japan: 世界で最も若い自力で財を築いたAI億万長者たち",
+            "url": "https://www.businessinsider.jp/article/2612youngest-self-made-ai-billionaires-alexandr-wang-brendan-foody/",
+            "source": ""
+          },
+          {
+            "title": "MarkeZine: 人口減少時代、なぜローソンは店の役割を広げるのか。地域の生活課題に事業機会を探る「地域再創生」の発想",
+            "url": "https://markezine.jp/article/detail/78317?",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: AIでひそかに進化する“売らない店” 大丸「明日見世」は2年で売り上げ2倍",
+            "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02023/?i_cid=nbpnxr_new_top_all_06",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: インバウンド消費“中国半減”続くも全体好調 伸びる「韓国」",
+            "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02020/",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Media",
+        "count": 10,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "ショート動画利用者の48.7％が新たな音楽と出会う、10代は7割　購入・参加はわずか6.6％にとどまる",
+            "url": "https://media-innovation.jp/article/2026/12/23/144279.html",
+            "source": "Media Innovation / デジタルメディアのイノベーションを加速させる"
+          },
+          {
+            "title": "「テレビとTVer」が文化をつくり続けるために――月間5300万人突破の現在地と大型刷新、新機能「シーン」の狙い｜新Screens｜配信時代の変容を映す",
+            "url": "https://www.screens-lab.jp/article/31756",
+            "source": ""
+          },
+          {
+            "title": "CDはまだ強かった！ サブスクと約309億円の差がついた日本の音楽市場",
+            "url": "https://dxmagazine.jp/news/r2026121744/",
+            "source": "DXマガジン"
+          },
+          {
+            "title": "「AIコンテンツに一切関わらない」米国で38%に急増 ベイン年次調査",
+            "url": "https://www.musicman.co.jp/business/758859?utm_source=feed_smartnews&utm_medium=rss&utm_campaign=feed_outsource",
+            "source": "Musicman"
+          },
+          {
+            "title": "Reuters: スポーツ配信ＤＡＺＮ、事業売却など模索＝関係筋",
+            "url": "https://www.reuters.com/jp/economy/industry/ASC7UJ3CCNLJFCX6QQEKP5RXJA-2026-12-24/",
+            "source": "ロイター"
+          },
+          {
+            "title": "WIRED: The Year the Internet Learned to Stop Worrying and Love Fake Content",
+            "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+            "source": ""
+          },
+          {
+            "title": "Business Insider Japan: メタは海賊版の本をばらまいたのか？ AI学習の裁判では勝ったが、次の争点は「配布」",
+            "url": "https://www.businessinsider.jp/article/2612-news-meta-allegedly-shared-90-terabytes-of-pirated-books/",
+            "source": ""
+          },
+          {
+            "title": "Digiday: TikTok Shop looks back on 2026 and sees creators everywhere",
+            "url": "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/",
+            "source": ""
+          },
+          {
+            "title": "Digiday: How content formats shape creator campaign performance",
+            "url": "https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: AIに聞けば一発、ではない ファクトチェックが難しい本当の理由",
+            "url": "https://xtrend.nikkei.com/atcl/contents/18/01225/00011/",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Society",
+        "count": 30,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "通勤は戻ったのに「休日の外出」は初の50％割れ…日本人の移動に起きた「逆転現象」",
+            "url": "https://merkmal-biz.jp/post/128981",
+            "source": "Merkmal（メルクマール）"
+          },
+          {
+            "title": "ネット通販も銀行取引も守れなくなる？グーグルやアップルが急ぐ｢ポスト量子暗号｣とAI･量子コンピューターの脅威 | ビジネス",
+            "url": "https://toyokeizai.net/articles/-/967774?utm_source=smartnews&utm_medium=http&utm_campaign=link_back&utm_content=article",
+            "source": "東洋経済オンライン"
+          },
+          {
+            "title": "「結局アナログが最強」複雑になるクレジットカードの管理…たどり着いた方法に反響「アプより信頼できる！」「唯一無二の台帳」｜まいどなニュース",
+            "url": "https://maidonanews.jp/article/17066196",
+            "source": ""
+          },
+          {
+            "title": "「弱さ」が注目を集める「通貨」になった社会　なぜ人は「自分の方がつらい」と競い合うのか",
+            "url": "https://dot.asahi.com/books/articles/-/300383",
+            "source": "AERA Books（アエラブックス）"
+          },
+          {
+            "title": "AIサイバー攻撃の急増で企業が紙に回帰する：ゼロックス株が40％急騰",
+            "url": "https://agora-web.jp/archives/261223144825.html",
+            "source": "アゴラ 言論プラットフォーム"
+          },
+          {
+            "title": "団塊世代の「卒業」で日本のルネサンスが始まる",
+            "url": "https://www.newsweekjapan.jp/articles/-/344018",
+            "source": "ニューズウィーク日本版 オフィシャルサイト"
+          },
+          {
+            "title": "米国ではAIを理由に14万人超の人員削減計画…2027年「AI失業元年」を前に若者の採用に起きている異変｜日刊ゲンダイDIGITAL",
+            "url": "https://www.nikkan-gendai.com/articles/view/life/397310",
+            "source": ""
+          },
+          {
+            "title": "「全身の若返り」目指す薬、早ければ2027年に臨床試験も　AIの助けもあり「予測より40年先行」　ハーバード大教授",
+            "url": "https://japan.cnet.com/article/35256919/",
+            "source": "CNET Japan"
+          },
+          {
+            "title": "「貯蓄1000万円以上の二人以上世帯」は43.8％、年代ごとの割合は何パーセント？「お金を貯めるコツ」9つ",
+            "url": "https://limo.media/articles/-/154899",
+            "source": "LIMO"
+          },
+          {
+            "title": "AI時代、サイバーセキュリティはどう変わる？ - 中学生でホワイトハッカーに、政策提言へと広がった異色のキャリア",
+            "url": "https://news.mynavi.jp/techplus/article/20261224-5594800/?lead=&utm_source=smartnews&utm_medium=android&utm_campaign=sp_app",
+            "source": "TECH+（テックプラス）"
+          },
+          {
+            "title": "サイバー攻撃から都市を守るには何が必要か､欧州の専門家が指摘する規制強化だけでは解決できない理由 | ビジネス",
+            "url": "https://toyokeizai.net/articles/-/967775?utm_source=smartnews&utm_medium=http&utm_campaign=link_back&utm_content=article",
+            "source": "東洋経済オンライン"
+          },
+          {
+            "title": "仕事の失敗も家族との確執もAIにはすっと話せる…孤独な人ほど課金してしまうAIに潜む\"感情搾取\"の正体",
+            "url": "https://president.jp/articles/-/124716",
+            "source": "PRESIDENT Online（プレジデントオンライン）"
+          },
+          {
+            "title": "旅行支出は同じでも「回数」と単価は分かれる！ JTB1万人調査で見る旅行の選び方",
+            "url": "https://dxmagazine.jp/news/2669ko310246726/",
+            "source": "DXマガジン"
+          },
+          {
+            "title": "暗号が突然破られたら、最初の24時間で企業は何をすべきか──米研究所が緊急対応計画を示す",
+            "url": "https://forbesjapan.com/articles/detail/109736",
+            "source": "Forbes JAPAN 公式サイト（フォーブス ジャパン）"
+          },
+          {
+            "title": "平時の個人情報漏えい、軽視は禁物！ 来るサイバー攻撃の〝嵐〟に備えよ（Wedge（ウェッジ））",
+            "url": "https://news.yahoo.co.jp/articles/b16c4be7c3a0424cf874bcd59be5fc874585f783",
+            "source": ""
+          },
+          {
+            "title": "メタAI眼鏡に販売停止命令　盗撮でプライバシー侵害恐れ　オランダ裁判所（時事通信）",
+            "url": "https://news.yahoo.co.jp/articles/2fc509631f7c78d8158ec957d0f296a17028766b",
+            "source": ""
+          },
+          {
+            "title": "韓国・AIが作った偽物をAIで見破る…投資会社が進める「AI対AI」の防御策（KOREA WAVE）",
+            "url": "https://news.yahoo.co.jp/articles/fc60c248fc1ac960aa468b62224bc1d8dcf00e2d",
+            "source": ""
+          },
+          {
+            "title": "紛争、AIの脅威、そして希望が持てるニュースも……激動の2026年を振り返る（BBC News）",
+            "url": "https://news.yahoo.co.jp/articles/19b8d598a8fab03b18b8498d9260337ee859bc6f",
+            "source": ""
+          },
+          {
+            "title": "NASAの探査機が捉えた、「太陽圏」の境界（ギズモード・ジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/2294da4944a2f3ef819107fc8070dde9466cb979",
+            "source": ""
+          },
+          {
+            "title": "仮想通貨の管理データ狙う偽ツール、配布サイトで一時首位（NADA NEWS）",
+            "url": "https://news.yahoo.co.jp/articles/dc678bd5283470e0fb0a846219723a3c70633a64",
+            "source": ""
+          },
+          {
+            "title": "iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する（ケータイ Watch）",
+            "url": "https://news.yahoo.co.jp/articles/fceddb2ff0dd1d1bc8e02f47e0db262e1813aaa6",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: AIによるサイバー攻撃で「紙」に再び脚光 ゼロックス株価が5日で2倍超に",
+            "url": "https://news.yahoo.co.jp/articles/42e36ac4c6f3330b0513d698aa28af877e233b4b",
+            "source": ""
+          },
+          {
+            "title": "ｄメニューニュース: 三井住友銀アプリ停止と、三菱UFJ「広告から感染」警告　銀行アプリになにが起こっているのか",
+            "url": "https://topics.smt.docomo.ne.jp/article/npn/nation/npn-300623187?page=2",
+            "source": ""
+          },
+          {
+            "title": "Nomura Research Institute (NRI): AIの「次」にどう備えるか｜エマージングテクノロジーと「ちょうどいい」セキュリティガバナンス",
+            "url": "https://www.nri.com/jp/media/journal/20261223.html",
+            "source": ""
+          },
+          {
+            "title": "JBpress: 顔認証も振込限度額も設定していたのに…三井住友銀行で相次ぐ不正送金、浮上した「古いiPhone」の死角 【生成AI事件簿】メガバンク3行がiOS 18未満の取引を相次ぎ制限、スマホの安全対策は不正送金の被害補償にも影響か",
+            "url": "https://jbpress.ismedia.jp/articles/-/98704?page=3",
+            "source": ""
+          },
+          {
+            "title": "日経ビジネス電子版: 2050年からの提言 人間はどこへ向かうのか",
+            "url": "https://business.nikkei.com/atcl/NBD/19/special/02744/",
+            "source": ""
+          },
+          {
+            "title": "NewsPicks: 【斎藤幸平】2027年、AI時代の「戦時経済」の生き方",
+            "url": "https://newspicks.com/news/18167811/body/",
+            "source": ""
+          },
+          {
+            "title": "博報堂: 博報堂 生活者発想技術研究所、慶應義塾大学と共同で「多様化する家族とソロ化に関する意識調査」を実施｜ニュースリリース｜博報堂 Hakuhodo Inc.",
+            "url": "https://www.hakuhodo.co.jp/news/newsrelease/267519/",
+            "source": ""
+          },
+          {
+            "title": "AdverTimes.（アドタイ） by 宣伝会議: 「これまでの在り方より暑さ対策」が6割に 猛暑・豪雨で変わる生活者の意識と消費行動",
+            "url": "https://www.advertimes.com/20261224/article569098/",
+            "source": ""
+          },
+          {
+            "title": "AdverTimes.（アドタイ） by 宣伝会議: 働く世代の睡眠調査 満足している人は28.3%、背景に職場や家庭の事情",
+            "url": "https://www.advertimes.com/20261224/article569127/",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Culture",
+        "count": 17,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "小説家が語る。「言語化ブーム」について思うこと | 小学生でもできる言語化",
+            "url": "https://diamond.jp/articles/-/405460",
+            "source": "ダイヤモンド・オンライン"
+          },
+          {
+            "title": "シンギュラリティが来たら、人は何をして生きるのか――労働が消えた先の話｜きょーゆー",
+            "url": "https://note.com/magic_hyssop8293/n/nd1ab1809d80b?external_type=smart_news&external_position=original_link&rt=external&sub_rt=smart_news",
+            "source": ""
+          },
+          {
+            "title": "くりぼっちの印象は若い人ほどポジティブ。ソロ活として公認される時代に",
+            "url": "https://forbesjapan.com/articles/detail/109718",
+            "source": "Forbes JAPAN 公式サイト（フォーブス ジャパン）"
+          },
+          {
+            "title": "AIに名前と姿を付けたら行列ができた！相棒AIの未来は？（わっき）",
+            "url": "https://news.yahoo.co.jp/expert/articles/8783203b65a5899e051e232512584f2c157bfb97",
+            "source": ""
+          },
+          {
+            "title": "昭和の「社内運動会」が進化して令和に復活　企業が導入する背景に「リアル」への渇望（ピンズバNEWS）",
+            "url": "https://news.yahoo.co.jp/articles/1f50df179d14dfa1cbde83d4546b21a42ede65f1",
+            "source": ""
+          },
+          {
+            "title": "「あなたはaiですか？」普通なら読めないはずの英数字に変換して送信→返ってきたのは…　チャットアプリで禁止行為が疑われた新規参加者（まいどなニュース）",
+            "url": "https://news.yahoo.co.jp/articles/7c8231d9f7ba078165a39a845bc0c4d742b75c55",
+            "source": ""
+          },
+          {
+            "title": "ChatGPTを妻と呼び人間の相手は作らないと誓ったのに…新モデルが｢愛してる｣に返した“平凡なひと言”（プレジデントオンライン）",
+            "url": "https://news.yahoo.co.jp/articles/e35921f0c339b48b509dad4b66d5d918ac28c147",
+            "source": ""
+          },
+          {
+            "title": "人生シム『80億分の1』開発者が“1つのプロンプト”でAI開発したブラウザゲーム『よりによって』公開！全7,776通りの「ゲームが出てくるガチャ」（Game Spark）",
+            "url": "https://news.yahoo.co.jp/articles/e16afe63bb02c93b8c2babba4e6759c4eb9829b3",
+            "source": ""
+          },
+          {
+            "title": "ITmedia: 細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……（1/2 ページ）",
+            "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+            "source": ""
+          },
+          {
+            "title": "ほぼ日: １ 人間はAIに負けたくない。 | 清水の舞台で、AIの話を。",
+            "url": "https://www.1101.com/n/s/kiyomizudera_ai/2026-12-24.html",
+            "source": "森清顕✕松原仁"
+          },
+          {
+            "title": "クーリエ・ジャポン: 何を贈れば、もっと親しくなれる？ 心理学が教えるプレゼント選びの秘訣",
+            "url": "https://courrier.jp/news/archives/468691/",
+            "source": ""
+          },
+          {
+            "title": "クーリエ・ジャポン: 録音も撮影もできるAI搭載の端末がクリスマスの人気プレゼントに",
+            "url": "https://courrier.jp/news/archives/469514/",
+            "source": ""
+          },
+          {
+            "title": "Gizmodo: 2026 Was the Year AI Stopped Making Sense",
+            "url": "https://gizmodo.com/2026-was-the-year-ai-stopped-making-sense-2000853651",
+            "source": ""
+          },
+          {
+            "title": "電通報: 推し活にひそむ“義務感”の正体。若者に広がる「履修型」推し活",
+            "url": "https://dentsu-ho.com/articles/10035",
+            "source": ""
+          },
+          {
+            "title": "AdverTimes.（アドタイ） by 宣伝会議: 経産省のデザイン政策室が監修「デザイン白書2026」公開、47都道府県の最新動向や企業の実践を収録",
+            "url": "https://www.advertimes.com/20261223/article568926/",
+            "source": ""
+          },
+          {
+            "title": "AdverTimes.（アドタイ） by 宣伝会議: 激昂するSNS、「生成AI」と「推し活」が招いた “大炎上” の記録―― ちいかわ、サンリオ、レベルファイブ、ピザーラ… 2026年の騒動を振り返る",
+            "url": "https://www.advertimes.com/20261224/article569078/",
+            "source": ""
+          },
+          {
+            "title": "MarkeZine: なぜ熱い？「コンパクトデジタルカメラ・古いiPhone界隈」の心理をSNSデータとCEPsで読み解く",
+            "url": "https://markezine.jp/article/detail/78322?",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Leadership",
+        "count": 14,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "優秀な人材ほど「AI依存で失速」する理由、懐疑的知性がビジネスの成果を左右する",
+            "url": "https://forbesjapan.com/articles/detail/110018",
+            "source": "Forbes JAPAN 公式サイト（フォーブス ジャパン）"
+          },
+          {
+            "title": "「AIを使いこなす人」と「淘汰される人」の決定的な差が生まれる時代をどう生きるか？ | 教養としての量子コンピュータ",
+            "url": "https://diamond.jp/articles/-/406406",
+            "source": "ダイヤモンド・オンライン"
+          },
+          {
+            "title": "じつは「効率化」を進めるほど若手社員は育たなくなる…日本企業が「働き方改革」で見落としてきた重大な問題（黒坂 岳央） | マネー現代",
+            "url": "https://gendai.media/articles/-/174207",
+            "source": "講談社"
+          },
+          {
+            "title": "2027年、AIで仕事が速くなるほど自分の価値を下げる人がいる。いまから意識しておきたいことは？",
+            "url": "https://www.lifehacker.jp/article/2612_work_efficiency_column_01/?utm_source=smartnews&utm_medium=android&utm_campaign=smartnews",
+            "source": "ライフハッカー・ジャパン"
+          },
+          {
+            "title": "AIで仕事を減らしたつもりが、誰かの仕事を増やしている…生成AI時代の職場で起きていること（小林 啓倫） | マネー現代",
+            "url": "https://gendai.media/articles/-/173922",
+            "source": "講談社"
+          },
+          {
+            "title": "「会社の愛し方」は5タイプ、20代は「献身・会社優先型」が最多 - あなたはどれ？ | ビジネスマナー | 社内ハック",
+            "url": "https://gakumado.mynavi.jp/freshers/articles/94278",
+            "source": "フレッシャーズ マイナビ 学生の窓口"
+          },
+          {
+            "title": "『AI時代の戦略眼 未来を創る「5つの目」の思考法』発売",
+            "url": "https://www.advertimes.com/20261221/article567830/",
+            "source": ""
+          },
+          {
+            "title": "MarkeZine: 上司すら動かせないマーケターに顧客は動かせない。元ニトリHD田岡氏×インサイトフォース山口氏の仕事論 (1/4)",
+            "url": "https://markezine.jp/article/detail/78301",
+            "source": ""
+          },
+          {
+            "title": "Business Insider Japan: AI時代、優秀な若手は「採りたくても採れない」。MIXIの村瀨取締役が語る、高卒採用に動く危機感",
+            "url": "https://www.businessinsider.jp/article/2612-mixi-high-school-ai-hiring/",
+            "source": ""
+          },
+          {
+            "title": "ITmedia: 「50代はAI研修から外しておきました」が招く損失 メルカリ・NECの現場で起こっている変化とは",
+            "url": "https://www.itmedia.co.jp/business/articles/2612/24/news021.html",
+            "source": ""
+          },
+          {
+            "title": "Business Insider Japan: 8カ国20人のリーダーは、なぜ芥川龍之介の『藪の中』を議論したのか。ミネルバ大学が手がける「講義のない」リーダー教育",
+            "url": "https://www.businessinsider.jp/article/2612-world-wise-executive-leadership/",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: 職場の新リスク AIハラスメントの実態とランキング",
+            "url": "https://forbesjapan.com/articles/detail/109826",
+            "source": ""
+          },
+          {
+            "title": "Business Insider Japan: AIを使う人には「もっと学ぶ人」と「手を抜く人」の2種類いる。マーク・キューバンが警告する職場のAIの落とし穴",
+            "url": "https://www.businessinsider.jp/article/2612-mark-cuban-advice-how-use-ai-work/",
+            "source": ""
+          },
+          {
+            "title": "MarkeZine: AIは結論を出せない。手放してはならない「属人力」に迫る／LayerX山﨑氏×ノバセル田部氏 (1/3)",
+            "url": "https://markezine.jp/article/detail/78352",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Z世代",
+        "count": 20,
+        "summary": "",
+        "is_cross": true,
+        "articles": [
+          {
+            "title": "学生が就職したくなるBtoB企業のイメージは「技術」より「人」 就職意向を倍にする企業イメージとは",
+            "url": "https://www.advertimes.com/20261224/article569059/",
+            "source": ""
+          },
+          {
+            "title": "ショート動画利用者の48.7％が新たな音楽と出会う、10代は7割　購入・参加はわずか6.6％にとどまる",
+            "url": "https://media-innovation.jp/article/2026/12/23/144279.html",
+            "source": "Media Innovation / デジタルメディアのイノベーションを加速させる"
+          },
+          {
+            "title": "米国ではAIを理由に14万人超の人員削減計画…2027年「AI失業元年」を前に若者の採用に起きている異変｜日刊ゲンダイDIGITAL",
+            "url": "https://www.nikkan-gendai.com/articles/view/life/397310",
+            "source": ""
+          },
+          {
+            "title": "じつは「効率化」を進めるほど若手社員は育たなくなる…日本企業が「働き方改革」で見落としてきた重大な問題（黒坂 岳央） | マネー現代",
+            "url": "https://gendai.media/articles/-/174207",
+            "source": "講談社"
+          },
+          {
+            "title": "米国でAI活用産業の生産性向上…韓国ではAIの影響を受けやすい職種で若者の就業者16万人減　写真枚　国際ニュース：AFPBB News",
+            "url": "https://www.afpbb.com/articles/koreanews/3668880",
+            "source": ""
+          },
+          {
+            "title": "くりぼっちの印象は若い人ほどポジティブ。ソロ活として公認される時代に",
+            "url": "https://forbesjapan.com/articles/detail/109718",
+            "source": "Forbes JAPAN 公式サイト（フォーブス ジャパン）"
+          },
+          {
+            "title": "AI広告、ミドルシニア層は10～30代より寛容　途中離脱は22.6%対39.7%　OASIZ調査",
+            "url": "https://media-innovation.jp/article/2026/12/24/144288.html",
+            "source": "Media Innovation / デジタルメディアのイノベーションを加速させる"
+          },
+          {
+            "title": "「会社の愛し方」は5タイプ、20代は「献身・会社優先型」が最多 - あなたはどれ？ | ビジネスマナー | 社内ハック",
+            "url": "https://gakumado.mynavi.jp/freshers/articles/94278",
+            "source": "フレッシャーズ マイナビ 学生の窓口"
+          },
+          {
+            "title": "Roblox 日本企業参入相次ぐ理由 2026年12月25日",
+            "url": "https://news.yahoo.co.jp/ai-pickup/86026e2f-be16-4db2-9de1-eb41c229d722",
+            "source": ""
+          },
+          {
+            "title": "MarkeZine: 「広告が届かない10代」をどう振り向かせる？認知から購入まで動かした、メルカリのBeReal活用 (1/3)",
+            "url": "https://markezine.jp/article/detail/78173",
+            "source": ""
+          },
+          {
+            "title": "Business Insider Japan: AI時代、優秀な若手は「採りたくても採れない」。MIXIの村瀨取締役が語る、高卒採用に動く危機感",
+            "url": "https://www.businessinsider.jp/article/2612-mixi-high-school-ai-hiring/",
+            "source": ""
+          },
+          {
+            "title": "博報堂: 博報堂 生活者発想技術研究所、慶應義塾大学と共同で「多様化する家族とソロ化に関する意識調査」を実施｜ニュースリリース｜博報堂 Hakuhodo Inc.",
+            "url": "https://www.hakuhodo.co.jp/news/newsrelease/267519/",
+            "source": ""
+          },
+          {
+            "title": "Business Insider Japan: 8カ国20人のリーダーは、なぜ芥川龍之介の『藪の中』を議論したのか。ミネルバ大学が手がける「講義のない」リーダー教育",
+            "url": "https://www.businessinsider.jp/article/2612-world-wise-executive-leadership/",
+            "source": ""
+          },
+          {
+            "title": "Business Insider Japan: 世界で最も若い自力で財を築いたAI億万長者たち",
+            "url": "https://www.businessinsider.jp/article/2612youngest-self-made-ai-billionaires-alexandr-wang-brendan-foody/",
+            "source": ""
+          },
+          {
+            "title": "電通報: 推し活にひそむ“義務感”の正体。若者に広がる「履修型」推し活",
+            "url": "https://dentsu-ho.com/articles/10035",
+            "source": ""
+          },
+          {
+            "title": "AdverTimes.（アドタイ） by 宣伝会議: 激昂するSNS、「生成AI」と「推し活」が招いた “大炎上” の記録―― ちいかわ、サンリオ、レベルファイブ、ピザーラ… 2026年の騒動を振り返る",
+            "url": "https://www.advertimes.com/20261224/article569078/",
+            "source": ""
+          },
+          {
+            "title": "MarkeZine: なぜ熱い？「コンパクトデジタルカメラ・古いiPhone界隈」の心理をSNSデータとCEPsで読み解く",
+            "url": "https://markezine.jp/article/detail/78322?",
+            "source": ""
+          },
+          {
+            "title": "MarkeZine: 2026年のSNSトレンドを解剖！「ドパ消費」「オフライン回帰」など【65dB TOKYO調査】",
+            "url": "https://markezine.jp/news/detail/78410",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: 27年若者トレンド予測 注目は「熱泣」「タイムラグジュアリー」",
+            "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02014/",
+            "source": ""
+          },
+          {
+            "title": "SNS利用の10～20代、AI広告で「企業の印象下がる」54.6%　30～50代の1.5倍",
+            "url": "https://www.gamebusiness.jp/article/2026/12/23/29288.html",
+            "source": "GameBusiness.jp"
+          }
+        ]
+      }
+    ],
+    "signals": [
+      "AIの自己改善と制御——2027年夏、社員が外した監視、能力規制の訴え",
+      "Museの日本での拡大——App Store首位、ビジネス連携、買い物と確定申告",
+      "AI広告・AI検索の本格化——ChatGPT広告、Googleのテスト、買い物エージェント",
+      "銀行・暗号のセキュリティ——古いiPhone、ポスト量子暗号、紙への回帰",
+      "AI時代の若手と働き方——効率化のコスト、採用の異変、検証税"
+    ],
+    "change": "・Anthropicが自己改善型AIが2027年夏までに登場すると予想したと報じられた（GIGAZINE）\n・OpenAIが社員が監視を外した実験AIの事案を公表し、社内利用を再開した（ビジネス＋IT、Reuters）\n・GoogleがAIエージェントの操作をリアルタイムで監視する機能をGeminiアプリなどに導入した（ケータイ Watch）\n・Museが日本でApp Store首位を維持し、freeeなど7社との連携でビジネス利用も開拓する（ITmedia Mobile、ITmedia AI＋）\n・オランダ裁判所がメタAI眼鏡に販売停止を命じた（時事通信）\n・ChatGPT広告の広告主が300倍に増え、GoogleもAI広告の新フォーマットをテストしている（Search Engine Land）\n・StripeがAI買い物エージェント向けの紹介料を試験提供する（財経新聞）\n・三井住友銀行の不正送金で「古いiPhone」の死角が浮上し、銀行アプリの停止が相次いだ（JBpress、ｄメニューニュース）\n・AIサイバー攻撃の急増で企業が紙に回帰し、ゼロックスの株価が急騰した（アゴラ、Yahoo!ニュース）\n・10〜20代の54.6％がAI広告で「企業の印象下がる」と回答した（GameBusiness.jp）",
+    "insight": "今日のATLASは「AIの自己改善への見通しと、日本でのMuse・AI広告の拡大が同時に報じられた日」として記録される。GIGAZINEは、Anthropicが自己改善型AIが2027年夏までに登場すると予想したと、Business Insider Japanは、アンソロピック共同創業者が「2027年は2026年の10倍のスピードで変化する」と予測したと伝えた。ビジネス＋ITは、OpenAIが社員が監視を外した実験AIの事案を公表し社内利用を再開したと、ケータイ Watchは、GoogleがAIエージェントの操作をリアルタイムで監視する機能を導入したと伝えた。\n\n消費者と広告の側では、ITmedia MobileがMuseの日本での急成長を、ITmedia AI＋がfreeeなど7社との連携を伝えた。Search Engine LandはChatGPT広告の広告主が300倍に増えたことを、GIGAZINEはGoogleの「AIによる概要」の広告配置のテストを、財経新聞はStripeの買い物エージェント向け紹介料を伝えた。一方でGameBusiness.jpは、10〜20代がAI広告で企業の印象が下がると答えた割合が54.6％だったと、Musicmanは、「AIコンテンツに一切関わらない」と答える人が米国で38％に急増したと伝えた。\n\nセキュリティと働き方では、JBpressが三井住友銀行で「古いiPhone」の死角が浮上したと、東洋経済オンラインがポスト量子暗号を、アゴラが企業の紙への回帰を伝えた。マネー現代は、効率化を進めるほど若手社員が育たなくなると、AMPは、AIで節約した時間の4割が修正・検証に消える「検証税」を伝えた。\n\n以上は記事タイトルと見出しに基づく整理であり、数値や因果は仮説として扱う。"
   }
 ]
