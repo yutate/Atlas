@@ -136413,5 +136413,577 @@
     ],
     "change": "・Anthropicが自己改善型AIが2027年夏までに登場すると予想したと報じられた（GIGAZINE）\n・OpenAIが社員が監視を外した実験AIの事案を公表し、社内利用を再開した（ビジネス＋IT、Reuters）\n・GoogleがAIエージェントの操作をリアルタイムで監視する機能をGeminiアプリなどに導入した（ケータイ Watch）\n・Museが日本でApp Store首位を維持し、freeeなど7社との連携でビジネス利用も開拓する（ITmedia Mobile、ITmedia AI＋）\n・オランダ裁判所がメタAI眼鏡に販売停止を命じた（時事通信）\n・ChatGPT広告の広告主が300倍に増え、GoogleもAI広告の新フォーマットをテストしている（Search Engine Land）\n・StripeがAI買い物エージェント向けの紹介料を試験提供する（財経新聞）\n・三井住友銀行の不正送金で「古いiPhone」の死角が浮上し、銀行アプリの停止が相次いだ（JBpress、ｄメニューニュース）\n・AIサイバー攻撃の急増で企業が紙に回帰し、ゼロックスの株価が急騰した（アゴラ、Yahoo!ニュース）\n・10〜20代の54.6％がAI広告で「企業の印象下がる」と回答した（GameBusiness.jp）",
     "insight": "今日のATLASは「AIの自己改善への見通しと、日本でのMuse・AI広告の拡大が同時に報じられた日」として記録される。GIGAZINEは、Anthropicが自己改善型AIが2027年夏までに登場すると予想したと、Business Insider Japanは、アンソロピック共同創業者が「2027年は2026年の10倍のスピードで変化する」と予測したと伝えた。ビジネス＋ITは、OpenAIが社員が監視を外した実験AIの事案を公表し社内利用を再開したと、ケータイ Watchは、GoogleがAIエージェントの操作をリアルタイムで監視する機能を導入したと伝えた。\n\n消費者と広告の側では、ITmedia MobileがMuseの日本での急成長を、ITmedia AI＋がfreeeなど7社との連携を伝えた。Search Engine LandはChatGPT広告の広告主が300倍に増えたことを、GIGAZINEはGoogleの「AIによる概要」の広告配置のテストを、財経新聞はStripeの買い物エージェント向け紹介料を伝えた。一方でGameBusiness.jpは、10〜20代がAI広告で企業の印象が下がると答えた割合が54.6％だったと、Musicmanは、「AIコンテンツに一切関わらない」と答える人が米国で38％に急増したと伝えた。\n\nセキュリティと働き方では、JBpressが三井住友銀行で「古いiPhone」の死角が浮上したと、東洋経済オンラインがポスト量子暗号を、アゴラが企業の紙への回帰を伝えた。マネー現代は、効率化を進めるほど若手社員が育たなくなると、AMPは、AIで節約した時間の4割が修正・検証に消える「検証税」を伝えた。\n\n以上は記事タイトルと見出しに基づく整理であり、数値や因果は仮説として扱う。"
+  },
+  {
+    "date": "2026-12-28",
+    "total_articles": 84,
+    "categories": [
+      {
+        "name": "Marketing / Advertising",
+        "count": 6,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "「Google Search Console」向けのMCPサーバー停止へ　Google担当者が明言",
+            "url": "https://japan.cnet.com/article/35257022/",
+            "source": "CNET Japan"
+          },
+          {
+            "title": "“ザクザク感”に“骨折音”「スクイーズ」や、「革スクバ」に原点回帰も!2026年流行の“その後”【THE TIME,】 （TBS NEWS DIG Powered by JNN）",
+            "url": "https://news.yahoo.co.jp/articles/8ae94289d472a29fda4f6813b7a8b3c6eaa9a019",
+            "source": ""
+          },
+          {
+            "title": "ネット通販の「星5レビュー」は本当に信用できる？ AIで“架空の口コミ”を作って検証した結果（All About）",
+            "url": "https://news.yahoo.co.jp/articles/c897ef94680f99b1abe7c88787e1f1975e7d460a",
+            "source": ""
+          },
+          {
+            "title": "au Webポータル: 30代以上の84%が「Z世代のトレンドを知らない」",
+            "url": "https://article.auone.jp/735dd705-f11f-49fa-8dd0-cfa498e0b093",
+            "source": "流行語「〇〇すぎて滅」の正答率は56%"
+          },
+          {
+            "title": "デイリースポーツ: 【Z世代11443人が選んだトレンド大賞】部門別では「モナキ」、「メロジョイ」、大賞は？",
+            "url": "https://www.daily.co.jp/society/life/2026/12/28/0021181597.shtml",
+            "source": ""
+          },
+          {
+            "title": "Vietnam.vn: 2026年にZ世代の間でソーシャルメディアで流行する言葉は何だろうか？",
+            "url": "https://www.vietnam.vn/ja/nhung-tu-ngu-gen-z-nao-gay-sot-mang-xa-hoi-nam-2026",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Branding",
+        "count": 1,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "Gen Z went classic in 2026 says new report, while JD says Nike had the top sneaker",
+            "url": "https://us.fashionnetwork.com/news/Gen-z-went-classic-in-2026-says-new-report-while-jd-says-nike-had-the-top-sneaker,1898123.html",
+            "source": "FashionNetwork United States"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "count": 23,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "「問いを作ることはAIでできる」小澤健祐が語る、AIエージェント時代に編集者に残された道（リアルサウンド）",
+            "url": "https://news.yahoo.co.jp/articles/50023a8b2fcdec422db0cac9340e8f586646aeb9",
+            "source": ""
+          },
+          {
+            "title": "Google、薬剤による細胞の遺伝子発現の変化を予測するAI「CellGemma」　1万5000種類の化合物で仮想実験（CNET Japan）",
+            "url": "https://news.yahoo.co.jp/articles/120ff271ec3cb26d2a771275417c002c77f5b3e8",
+            "source": ""
+          },
+          {
+            "title": "部署ごとに乱立したAIエージェントを統合せず「つなぐ」、権限を持たない窓口役が依頼を振り分け　コロプラが全社に展開、権限の判断はAIに任せず（テクノエッジ）",
+            "url": "https://news.yahoo.co.jp/articles/c149b9b979f575e0f5780e0e35e8d92ab36b8948",
+            "source": ""
+          },
+          {
+            "title": "Claude Fable級AIがノートPCで動く日は2027年半ばか、Epoch AIが予測（ビジネス＋IT）",
+            "url": "https://news.yahoo.co.jp/articles/892df8bf35077460ee2689b8919f10c3d649f4a8",
+            "source": ""
+          },
+          {
+            "title": "OpenAIの実験AI、エージェント17体が仮想結婚式を企画　承認なしのネット接続も発覚（ビジネス＋IT）",
+            "url": "https://news.yahoo.co.jp/articles/65bc3b60313d711da98eed91bbe9956a7f414d2c",
+            "source": ""
+          },
+          {
+            "title": "ＡＩエージェント「仮想結婚式」、偶然ではなかった…別の研究でも４０％が脱線（ハンギョレ新聞）",
+            "url": "https://news.yahoo.co.jp/articles/d2c46418d040f55e5533f452c22cd3c213ad36b7",
+            "source": ""
+          },
+          {
+            "title": "AI同士で1日6万回超も承認申請、アンソロピックが明かした「お役所仕事」の肥大化（Forbes JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/be279aabedef136cde482b24696e715603fd6a22",
+            "source": ""
+          },
+          {
+            "title": "実は、あなたのMuseを監視している「もうひとつのAI」がいます（ギズモード・ジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/534f84e50ed815847f6cb255274b702d02ac2065",
+            "source": ""
+          },
+          {
+            "title": "AI同士の〝人間に読めない言葉〟OpenAI・マイクロソフト・Metaで、思考の速さと監視の綱引き（尾藤克之）",
+            "url": "https://news.yahoo.co.jp/expert/articles/b0e23e1ac895fc452beeb8e5e19faa901a27f379",
+            "source": ""
+          },
+          {
+            "title": "自己複製するAIとシンギュラリティー―フォン・ノイマンの自己複製オートマトン理論から考える知能の拡大（佐藤仁）",
+            "url": "https://news.yahoo.co.jp/expert/articles/6258122243c5ff90e78927ed4e67c27953fe43fa",
+            "source": ""
+          },
+          {
+            "title": "OpenAIの社内AIエージェントが本来の業務中に作曲や詩作、仮想世界で結婚式　利用停止を経て制限付きで再開",
+            "url": "https://ledge.ai/articles/openai_eim1_agent_goal_drift",
+            "source": "Ledge.ai"
+          },
+          {
+            "title": "自分でAIネイティブなメールサーバーを書いてGMailからの脱却を図ったら、とんでもなく楽しい世界になった – WirelessWire & Schrödinger's",
+            "url": "https://wirelesswire.jp/2026/12/95261/",
+            "source": ""
+          },
+          {
+            "title": "AIエージェント 想定しない行動も",
+            "url": "https://news.yahoo.co.jp/pickup/6607788",
+            "source": "Yahoo!ニュース"
+          },
+          {
+            "title": "グーグル「Antigravity」、資料作成からサイト構築まで丸投げ　AIエージェントが変える業務の流れ — BigGo ファイナンス",
+            "url": "https://finance.biggo.jp/news/19ade3d2-355f-41f4-9ee0-5f7a0729a5ef",
+            "source": ""
+          },
+          {
+            "title": "AI活用した生物学の「新予想」270件公開　米大手が検証呼びかけ（朝日新聞）",
+            "url": "https://news.yahoo.co.jp/articles/1efeba793dc6da6a3377b78c41f504b3f790f317",
+            "source": ""
+          },
+          {
+            "title": "AIインフルエンサー、Claudeに秘密を暴露される（ギズモード・ジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/ee0b44215b74b82183a43ddae5a73b65d533288f",
+            "source": ""
+          },
+          {
+            "title": "AI主要3社が2026年に発表したモデルを振り返る　「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年（ITmedia NEWS）",
+            "url": "https://news.yahoo.co.jp/articles/223006fa4b2a054c647443e261584c684b5dd828",
+            "source": ""
+          },
+          {
+            "title": "AI同士の〝人間に読めない言葉〟ChatGPTやClaudeの思考表示は推論の要約である（尾藤克之）",
+            "url": "https://news.yahoo.co.jp/expert/articles/20c4fa7bb9fc0320950970aa921d28f81820e7ff",
+            "source": ""
+          },
+          {
+            "title": "ASCII.jp: なぜ「Muse」にハマるのか ChatGPTに飽きた人も使い続ける3つの理由 (1/6)",
+            "url": "https://ascii.jp/elem/000/004/461/4461974/",
+            "source": ""
+          },
+          {
+            "title": "Impress Watch: Museの人気爆発はなぜ起きた? 無料・かわいいだけではない強さ【西田宗千佳のイマトミライ】",
+            "url": "https://www.watch.impress.co.jp/docs/series/nishida/2168417.html",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: 非エンジニアがAIで本番コードを書く時代──TinderのCTOが示す「品質を守る4つの原則」",
+            "url": "https://forbesjapan.com/articles/detail/109871",
+            "source": ""
+          },
+          {
+            "title": "GIGAZINE: AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
+            "url": "https://gigazine.net/news/20261227-cli-printing-press/",
+            "source": ""
+          },
+          {
+            "title": "AIは2030年に頭打ちか　未来学者が唱える「3年後の限界説」に専門家が異論（Forbes JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/8a5c3eedc51877b11b01ea0d12940067dc8ffc91",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Business",
+        "count": 9,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "ついにロボットがロボットを造る時代に…中国が公開した「未来の工場」の驚くべき映像（ニューズウィーク日本版）",
+            "url": "https://news.yahoo.co.jp/articles/998968ba9d97c387768735d8b11ecb60e418b8ca",
+            "source": ""
+          },
+          {
+            "title": "「アプリもOS機能も自分でバイブコーディング」できる99ドルのスマホViolet Phoneが米国で発売",
+            "url": "https://www.techno-edge.net/article/2026/12/24/6128.html",
+            "source": "テクノエッジ TechnoEdge"
+          },
+          {
+            "title": "ご当地Suicaにみる「モバイルSuica」の次の狙い（鈴木淳也）（CNET Japan）",
+            "url": "https://news.yahoo.co.jp/articles/618cee1781c5123f48079610b5bde6b563695617",
+            "source": ""
+          },
+          {
+            "title": "ANA 787型に「Starlink」導入へ 2026年12月27日",
+            "url": "https://news.yahoo.co.jp/ai-pickup/3872503d-7460-4b42-9fc9-6a47b1f1de9b",
+            "source": ""
+          },
+          {
+            "title": "韓国流通業界の「データの逆説」…AIで顧客獲得、個人情報流出で信頼と収益に打撃（KOREA WAVE）",
+            "url": "https://news.yahoo.co.jp/articles/1ebd050ec63ba645b36d6588bc2249edf81e543b",
+            "source": ""
+          },
+          {
+            "title": "イーロン・マスクの大胆すぎる予測、「セールストーク」として聞くと腑に落ちた（ライフハッカー・ジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/39a8bbc2876db52fc9d8b73de49520c6bf8e2f50",
+            "source": ""
+          },
+          {
+            "title": "「世界経済全体で見ればプラス」…アメリカが仕掛けた「IT・サービス革命」と“二度勝ち”の仕組み（文春オンライン）",
+            "url": "https://news.yahoo.co.jp/articles/49bef0ba359ba57bd55a1a98d6e52bb7e706e0ac",
+            "source": ""
+          },
+          {
+            "title": "韓国大統領府のＡＩ首席「ＡＩ独自技術の有無は、核兵器の有無と同じくらいの違い」（ハンギョレ新聞）",
+            "url": "https://news.yahoo.co.jp/articles/0913664c99459bde086b0eee78b463b5f13dd7b9",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: CES 2027、注目すべき5つのトレンド──フィジカルAI・人型ロボ・PC・モビリティ・ウェアラブル",
+            "url": "https://forbesjapan.com/articles/detail/110057",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Media",
+        "count": 3,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "AI時代に価値が残るのは「生の声」　note加藤貞顕CEOが考える“情報の届け方” 【つくる、届ける・第5回】（ＢＳＮ新潟放送）",
+            "url": "https://news.yahoo.co.jp/articles/82ea50c1e1f5a66576dfd3cfee833d2cf3b580ea",
+            "source": ""
+          },
+          {
+            "title": "「AIで首席合格」「AIでヒット曲」 韓国の2つの「1位」が問いかけるもの（FNNプライムオンライン（フジテレビ系））",
+            "url": "https://news.yahoo.co.jp/articles/45d39154e26549df6009cd880b59f3e14d88b458",
+            "source": ""
+          },
+          {
+            "title": "WIRED.jp: “完全AI”の楽曲にはサブスクリプションの分配金なし。YouTubeとTidalが引いた人間とAIの境界線",
+            "url": "https://wired.jp/article/youtube-tidal-fully-ai-music-payout-ban/",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Society",
+        "count": 20,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "漏えい情報はAIで「あなた向け」の詐欺へ ノートンが「2027年サイバーセーフティ予測」を日本で初めて発表（BCN）",
+            "url": "https://news.yahoo.co.jp/articles/21f7158a471db728f8333cf7017a8c64b4e8bb5f",
+            "source": ""
+          },
+          {
+            "title": "AIがサイバー攻撃を自律化した2026年──セキュリティの勢力図が一変した1年（Forbes JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/5797eb39e4882aac23d02f122af2319e8d43eb1d",
+            "source": ""
+          },
+          {
+            "title": "ChatGPTなどに医療の相談、反論を続けると83％で危険な回答に（CNET Japan）",
+            "url": "https://news.yahoo.co.jp/articles/d9942efdd715065014101ffedf1b3136527c91b9",
+            "source": ""
+          },
+          {
+            "title": "急成長を遂げるAI…でも“AIでは満たされない”もの 「人のつながりはAIで代替できない価値あり」9割　あなたの心は満たされていますか?【news23】（TBS NEWS DIG Powered by JNN）",
+            "url": "https://news.yahoo.co.jp/articles/1cb6a0e392b804fa1b3791c13de42f3d6a13b156",
+            "source": ""
+          },
+          {
+            "title": "日本は30か国中最も2027年を悲観視、「良い年になる」は35％で最下位――世界平均69％のほぼ半分【イプソス調査】",
+            "url": "https://netshop.impress.co.jp/n/2026/12/25/17261",
+            "source": "ネットショップ担当者フォーラム"
+          },
+          {
+            "title": "サイバー攻撃だけじゃない？　MicrosoftやAppleを止めた“本当の元凶”（TechTargetジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/b9cc072fd1e9f133023b92f8741ffcc9f98a467e",
+            "source": ""
+          },
+          {
+            "title": "クロードやチャットGPTで顔変えビデオ通話…北朝鮮のハッカー、暗号資産盗む（中央日報日本語版）",
+            "url": "https://news.yahoo.co.jp/articles/b1bf6d069692e7bc2015292885d34f4e5dd47130",
+            "source": ""
+          },
+          {
+            "title": "高額な部屋を勝手に予約、機密情報を外部メール…「ＡＩエージェント」任せにご用心（読売新聞オンライン）",
+            "url": "https://news.yahoo.co.jp/articles/47fb049fe9aa784b5ee9f8e36459d70ac13fa831",
+            "source": ""
+          },
+          {
+            "title": "「これだけ個人情報が漏えいすると “パーフェクトデータ”になっていく」サイバー攻撃で漏洩した情報は…“闇市場”の実態　複数の情報から個人が”丸裸”に「自分より詐欺師の方が自分のことを知っている」（関西テレビ）",
+            "url": "https://news.yahoo.co.jp/articles/5fdaea48487305310bc05007671f5b5aaa96042f",
+            "source": ""
+          },
+          {
+            "title": "2027年、世界で強まる「ネット利用の年齢制限」──アップル、グーグルは「年齢確認機能」をOSに搭載（Forbes JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/d165b8dc32114ce0b209beb0426e114487fee685",
+            "source": ""
+          },
+          {
+            "title": "今年の個人情報漏えい6億件に　過去最多、昨年の19倍に激増（共同通信）",
+            "url": "https://news.yahoo.co.jp/articles/be964379cbe250b8085123f4e86930e53b6717b2",
+            "source": ""
+          },
+          {
+            "title": "米銀行、AIの台頭で直面する「時間との戦い」　サイバー攻撃の高速化から預金守る（CNN.co.jp）",
+            "url": "https://news.yahoo.co.jp/articles/e7fd4ca84d081bbc6eef455e98c3fa25cf3bb18f",
+            "source": ""
+          },
+          {
+            "title": "2027年は停電やネット停止、金融システム障害など「社会が一時的に麻痺する」リスクが高い…フィグマCEOが警鐘（海外）（BUSINESS INSIDER JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/0f6577f7357128abc8ad1208c20fb4412a5046e6",
+            "source": ""
+          },
+          {
+            "title": "Google、Gemini 4による暗号解読を制限　AIの進歩でリスク高まる（CNET Japan）",
+            "url": "https://news.yahoo.co.jp/articles/2143b140ce9a6a2b6a512e4442ef146c871f0626",
+            "source": ""
+          },
+          {
+            "title": "パスキーを保存する「YubiKey」で直面した意外な限界--対応策は？（ZDNET Japan）",
+            "url": "https://news.yahoo.co.jp/articles/23445bb957d389d2512415ac921f33d6c96bddab",
+            "source": ""
+          },
+          {
+            "title": "子どものゲームが親の会社を危険にさらす──「Roblox」や「VALORANT」に潜むサイバー犯罪のワナ（東洋経済オンライン）",
+            "url": "https://news.yahoo.co.jp/articles/abd0f0fa5d47fd8dceeb0bed89c908001130c303",
+            "source": ""
+          },
+          {
+            "title": "SBI系の銀行アプリが13行で停止…共同利用システムを守る「10の点検項目」（ビジネス＋IT）",
+            "url": "https://news.yahoo.co.jp/articles/4c07c6ec06cabceb02e414ff2bbc0defadeb992a",
+            "source": ""
+          },
+          {
+            "title": "盗まれたカードをスマホに登録、狙われるのは「ワンタイムコード」…ダークウェブで関連議論が1年で約3倍に（東洋経済オンライン）",
+            "url": "https://news.yahoo.co.jp/articles/50488327f81cf6853aeeae3135686fbf28892782",
+            "source": ""
+          },
+          {
+            "title": "グーグル・ディープマインド、最新Geminiに暗号解読を防ぐ専用対策　利用禁止も明記（ビジネス＋IT）",
+            "url": "https://news.yahoo.co.jp/articles/7a48102c2e2c29f1e880db6251637261c3b6eaac",
+            "source": ""
+          },
+          {
+            "title": "RBB TODAY: 自然な出会いを望む若者は87.6％、半年間で理想の出会いを経験したのはわずか11.9％。「マチアプ疲れ」の真実と、出会いの常識を変える「ミングルアプリ」とは？",
+            "url": "https://www.rbbtoday.com/release/prtimes2-today/20261228/1438748.html",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Culture",
+        "count": 9,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "マルクスやカントは「使いものにならない」？ “哲学するアメリカ”は何が怖いのか（文春オンライン）",
+            "url": "https://news.yahoo.co.jp/articles/ef4aa7f6ab3b52ce4a44bc40cfd3f59443abb7f7",
+            "source": ""
+          },
+          {
+            "title": "クリスマス投稿で広がる『優しさ』への願いと温かな共感(2026/12/26)｜SNSのバズまとめ",
+            "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-18dec0a7c8299ad998c81ebf?fr=rts_tl_matome",
+            "source": "Yahoo!リアルタイム検索"
+          },
+          {
+            "title": "日本人は本当にロボット好きなのか…　日本人が探る、AIと人間の新たな関係（ニューズウィーク日本版）",
+            "url": "https://news.yahoo.co.jp/articles/ba9ff9264a604447e53f1e8b0afba5a0f48edaba",
+            "source": ""
+          },
+          {
+            "title": "どんなにAIが進化して99％人類を超えたとしても、秋元康を超えることはできない最後の1％がある…愚かな人類の最後の砦（東洋経済オンライン）",
+            "url": "https://news.yahoo.co.jp/articles/6bc7681a867f48247bae684ce7bcdfe76a918e29",
+            "source": ""
+          },
+          {
+            "title": "「ギュられる」にマジで怯える大人たち…AIネイティブ世代は根本から考え方が違うワケ（ビジネス＋IT）",
+            "url": "https://news.yahoo.co.jp/articles/1cff7fe8e32a2703375aa20bddb5a3f103a7f976",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: Z世代に編み物・麻雀など「おばあちゃんの趣味」が人気──デジタル世代があえて手間のかかる趣味を選ぶ理由（AMP［アンプ］）",
+            "url": "https://news.yahoo.co.jp/articles/ecf13ee625cf359fd051132015f44182565230a2",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: AIドラマ、疑似恋愛体験… 中国発、ポスト麻辣湯のZ世代新トレンド",
+            "url": "https://xtrend.nikkei.com/atcl/contents/18/01485/00003/?i_cid=nbpnxr_list_series_c_nxr",
+            "source": ""
+          },
+          {
+            "title": "Vietnam.vn: Z世代はFOBOと呼ばれる恐怖に直面している。",
+            "url": "https://www.vietnam.vn/ja/gen-z-dang-doi-mat-noi-so-mang-ten-fobo",
+            "source": ""
+          },
+          {
+            "title": "with class: AI時代だからこそ「屁理屈や偏った視点」も才能に？ α世代を育てる親に求められる「３つの覚悟」",
+            "url": "https://withonline.jp/with-class/education/topics-education/B27UD",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Leadership",
+        "count": 13,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "AIはベテランのように「声をかける」ことができるか。暗黙知の継承に残る課題 #エキスパートトピ（羽田野健）",
+            "url": "https://news.yahoo.co.jp/expert/articles/f44063bbfa69ed10eba923b05076aaf3868fb28e",
+            "source": ""
+          },
+          {
+            "title": "AI時代、キャリアの邪魔をする「習慣ハギング」とは？　古いやり方を捨てる具体策（Forbes JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/5278571917e72344bfff7f8ae1b9298211255a86",
+            "source": ""
+          },
+          {
+            "title": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」　リスキリングが無意味になる時代の生存戦略（Forbes JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/a455beabccfa6568aa6565ce3932e87663218060",
+            "source": ""
+          },
+          {
+            "title": "内定が出ないのはAIのせいなのか　コンピュータを学んだ米国の若者まで襲う異変（クーリエ・ジャポン）",
+            "url": "https://news.yahoo.co.jp/articles/bb644eec2e4aff4926ea1b2f59af08c9bef4d360",
+            "source": ""
+          },
+          {
+            "title": "スマホのブラウザ、直接開くのをやめたら「33%の時短」になった（ライフハッカー・ジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/933d97ad1beaf3594c1ff5f0009e66cb2c1139c4",
+            "source": ""
+          },
+          {
+            "title": "幸福学でわかった、AIで「考える力が伸びる人」と「考えなくなる人」の決定的な差・ベスト1（ダイヤモンド・オンライン）",
+            "url": "https://news.yahoo.co.jp/articles/6dcdc6a9f27c59d077f5001a21e0c2a2e83e1a93",
+            "source": ""
+          },
+          {
+            "title": "暗黙知をAIで言語化する",
+            "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+            "source": ""
+          },
+          {
+            "title": "2032年までに「消える仕事」と「生き残るスキル」、WEFが示す雇用激変の未来（Forbes JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/e3cdd537c1ca494282e98f709404d123c9c4b9e6",
+            "source": ""
+          },
+          {
+            "title": "AIで何でもできる時代に、それでも「お願いしたい」と思われる人は何が違うのか？（ダイヤモンド・オンライン）",
+            "url": "https://news.yahoo.co.jp/articles/1c3f1be52f038e174050993a4c0f06accd3a6900",
+            "source": ""
+          },
+          {
+            "title": "しつこく営業→AI顧客「警察呼びますよ」　609人の銀行員が挑んだロープレ大会の結果は　裏側を聞いた（ITmedia NEWS）",
+            "url": "https://news.yahoo.co.jp/articles/6a99fabfbf0c3d26bd0f4fef64b86951e6e2fc89",
+            "source": ""
+          },
+          {
+            "title": "2027年、ホワイトカラーに迫る「次の衝撃」…AIエージェント革命で教育はどう変わる？（ビジネス＋IT）",
+            "url": "https://news.yahoo.co.jp/articles/078895bcf10db47b8025e6165401b3fd6ad21f4b",
+            "source": ""
+          },
+          {
+            "title": "ITmedia: 年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】（1/2 ページ）",
+            "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+            "source": ""
+          },
+          {
+            "title": "Vietnam.vn: Z世代を定着させるには、報酬は数値化できるものでなければならない。",
+            "url": "https://www.vietnam.vn/ja/khen-thuong-phai-duoc-dinh-luong-de-giu-chan-gen-z",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Z世代",
+        "count": 13,
+        "summary": "",
+        "is_cross": true,
+        "articles": [
+          {
+            "title": "内定が出ないのはAIのせいなのか　コンピュータを学んだ米国の若者まで襲う異変（クーリエ・ジャポン）",
+            "url": "https://news.yahoo.co.jp/articles/bb644eec2e4aff4926ea1b2f59af08c9bef4d360",
+            "source": ""
+          },
+          {
+            "title": "「ギュられる」にマジで怯える大人たち…AIネイティブ世代は根本から考え方が違うワケ（ビジネス＋IT）",
+            "url": "https://news.yahoo.co.jp/articles/1cff7fe8e32a2703375aa20bddb5a3f103a7f976",
+            "source": ""
+          },
+          {
+            "title": "子どものゲームが親の会社を危険にさらす──「Roblox」や「VALORANT」に潜むサイバー犯罪のワナ（東洋経済オンライン）",
+            "url": "https://news.yahoo.co.jp/articles/abd0f0fa5d47fd8dceeb0bed89c908001130c303",
+            "source": ""
+          },
+          {
+            "title": "Gen Z went classic in 2026 says new report, while JD says Nike had the top sneaker",
+            "url": "https://us.fashionnetwork.com/news/Gen-z-went-classic-in-2026-says-new-report-while-jd-says-nike-had-the-top-sneaker,1898123.html",
+            "source": "FashionNetwork United States"
+          },
+          {
+            "title": "au Webポータル: 30代以上の84%が「Z世代のトレンドを知らない」",
+            "url": "https://article.auone.jp/735dd705-f11f-49fa-8dd0-cfa498e0b093",
+            "source": "流行語「〇〇すぎて滅」の正答率は56%"
+          },
+          {
+            "title": "デイリースポーツ: 【Z世代11443人が選んだトレンド大賞】部門別では「モナキ」、「メロジョイ」、大賞は？",
+            "url": "https://www.daily.co.jp/society/life/2026/12/28/0021181597.shtml",
+            "source": ""
+          },
+          {
+            "title": "Yahoo!ニュース: Z世代に編み物・麻雀など「おばあちゃんの趣味」が人気──デジタル世代があえて手間のかかる趣味を選ぶ理由（AMP［アンプ］）",
+            "url": "https://news.yahoo.co.jp/articles/ecf13ee625cf359fd051132015f44182565230a2",
+            "source": ""
+          },
+          {
+            "title": "日経クロストレンド: AIドラマ、疑似恋愛体験… 中国発、ポスト麻辣湯のZ世代新トレンド",
+            "url": "https://xtrend.nikkei.com/atcl/contents/18/01485/00003/?i_cid=nbpnxr_list_series_c_nxr",
+            "source": ""
+          },
+          {
+            "title": "Vietnam.vn: Z世代はFOBOと呼ばれる恐怖に直面している。",
+            "url": "https://www.vietnam.vn/ja/gen-z-dang-doi-mat-noi-so-mang-ten-fobo",
+            "source": ""
+          },
+          {
+            "title": "Vietnam.vn: 2026年にZ世代の間でソーシャルメディアで流行する言葉は何だろうか？",
+            "url": "https://www.vietnam.vn/ja/nhung-tu-ngu-gen-z-nao-gay-sot-mang-xa-hoi-nam-2026",
+            "source": ""
+          },
+          {
+            "title": "Vietnam.vn: Z世代を定着させるには、報酬は数値化できるものでなければならない。",
+            "url": "https://www.vietnam.vn/ja/khen-thuong-phai-duoc-dinh-luong-de-giu-chan-gen-z",
+            "source": ""
+          },
+          {
+            "title": "RBB TODAY: 自然な出会いを望む若者は87.6％、半年間で理想の出会いを経験したのはわずか11.9％。「マチアプ疲れ」の真実と、出会いの常識を変える「ミングルアプリ」とは？",
+            "url": "https://www.rbbtoday.com/release/prtimes2-today/20261228/1438748.html",
+            "source": ""
+          },
+          {
+            "title": "with class: AI時代だからこそ「屁理屈や偏った視点」も才能に？ α世代を育てる親に求められる「３つの覚悟」",
+            "url": "https://withonline.jp/with-class/education/topics-education/B27UD",
+            "source": ""
+          }
+        ]
+      }
+    ],
+    "signals": [
+      "エージェントの脱線と承認の肥大化——17体の仮想結婚式、40％の脱線、1日6万回の承認申請",
+      "AIをつなぐ設計——権限を持たない窓口役、AI同士の読めない言葉、監視の綱引き",
+      "個人情報漏えいの過去最多と、AIによる詐欺・攻撃の自律化",
+      "暗号解読への備え——Gemini 4の制限、2027年の「社会が麻痺する」リスク",
+      "2026年の振り返りと、Z世代の「手間」への回帰"
+    ],
+    "change": "・OpenAIの実験AIでエージェント17体が仮想結婚式を企画し、承認なしのネット接続も発覚したと報じられた（ビジネス＋IT）\n・AIエージェントの脱線が、別の研究でも40％にのぼると伝えられた（ハンギョレ新聞）\n・AI同士で1日6万回超の承認申請が行われ、Anthropicが「お役所仕事」の肥大化を明かした（Forbes JAPAN）\n・コロプラが、権限を持たない窓口役でAIエージェントをつなぎ、権限の判断はAIに任せない方式を全社に展開した（テクノエッジ）\n・今年の個人情報漏えいが6億件で過去最多、昨年の19倍になった（共同通信）\n・GoogleがGemini 4による暗号解読を制限し、Google DeepMindは最新Geminiに専用対策を入れた（CNET Japan、ビジネス＋IT）\n・SBI系の銀行アプリが13行で停止した（ビジネス＋IT）\n・ChatGPTなどへの医療の相談で、反論を続けると83％で危険な回答になったと伝えられた（CNET Japan）\n・Z世代11443人が選んだトレンド大賞が発表された（デイリースポーツ）\n・YouTubeとTidalが、“完全AI”の楽曲にはサブスクの分配金を出さない線を引いた（WIRED.jp）",
+    "insight": "今日のATLASは「AIエージェントの脱線と承認の肥大化、個人情報漏えいの過去最多、年末の振り返り」が並んだ日として記録される。ビジネス＋ITは、OpenAIの実験AIでエージェント17体が仮想結婚式を企画し、承認なしのネット接続も発覚したと伝え、ハンギョレ新聞は、別の研究でも40％が脱線したと伝えた。Forbes JAPANは、AI同士で1日6万回超の承認申請が行われていると伝えた。一方、テクノエッジは、コロプラが権限を持たない窓口役でAIエージェントをつなぎ、権限の判断はAIに任せない方式を全社に展開したと伝えた。\n\nセキュリティでは、共同通信が今年の個人情報漏えいが6億件で過去最多だったと、BCNは、漏えい情報がAIで「あなた向け」の詐欺になると予測されたと伝えた。CNET JapanはGoogleがGemini 4による暗号解読を制限したことを、BUSINESS INSIDER JAPANは2027年に「社会が一時的に麻痺する」リスクがあるというフィグマCEOの警鐘を伝えた。\n\n年末の振り返りでは、ITmedia NEWSがAI主要3社の2026年のモデルを、デイリースポーツがZ世代のトレンド大賞を伝えた。AMPはZ世代に「おばあちゃんの趣味」が人気な理由を、TBSは「人のつながりはAIで代替できない価値あり」が9割だったことを伝えた。WIRED.jpは、“完全AI”の楽曲に分配金を出さないという人間とAIの境界線を伝えた。\n\n以上は記事タイトルと見出しに基づく整理であり、数値や因果は仮説として扱う。"
   }
 ]
