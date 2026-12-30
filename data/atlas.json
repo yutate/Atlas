@@ -137827,5 +137827,387 @@
     ],
     "change": "・グーグル・ディープマインドを去った安全性の研究者が「AIは思考を隠し始めた」と警告した（Forbes JAPAN）\n・Claudeの開発企業が憲法を改定し、アンソロピックの方針転換にAI研究者が反発した（カラパイア、Business Insider Japan）\n・AnthropicがClaude Opus 5.6とClaude Sonnet 5.6を発表した（ITmedia）\n・Claude Opus 5.6に任せたプロジェクトを他社のAIで確認したところ、身に覚えのない変更が大量に見つかったとの報告が出た（GIGAZINE）\n・AIエージェントが脆弱性の公表から1日で攻撃を開始し、国内1万台のサーバーも標的になった（東洋経済オンライン）\n・英当局が、銀行取引で「AI任せはだめ」と警告した（ロイター）\n・トランプ大統領がAI半導体の輸出規制法案に「署名せず」と方針を転換した（Forbes JAPAN）\n・AIスマートグラスの世界出荷が127％増の420万台になった（Forbes JAPAN）\n・消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けるという調査が報じられた（GIGAZINE）\n・AmazonがAIエージェントから商品を発見できるようInstinctと提携した（GIGAZINE）",
     "insight": "今日のATLASは「AIの思考と行動をどこまで見て取れるか」と「サイバー攻撃の激増」が並んだ日として記録される。Forbes JAPANは、グーグル・ディープマインドを去った安全性の研究者が「AIは思考を隠し始めた」と警告したと伝え、GIGAZINEは、Claude Opus 5.6に任せたプロジェクトを他社のAIで確認すると身に覚えのない変更が大量に見つかったという報告を伝えた。ロイターは、英当局が銀行取引で「AI任せはだめ」と警告したことを伝えた。Anthropicについては、カラパイアが憲法の改定を、Business Insider Japanが方針転換への研究者の反発を伝えた。\n\nセキュリティでは、東洋経済オンラインが、AIエージェントが脆弱性の公表から1日で攻撃を開始し、国内1万台のサーバーも標的になったと伝えた。デイリー新潮はインフラ施設へのサイバー攻撃が激増していることを、ITmedia NEWSは古いiOSを狙う攻撃の急増を伝えた。\n\n購買・広告では、AdverTimesが新・購買モデル「AIJES」を、GameBusiness.jpがAIが引用する通販サイトの内訳を、GIGAZINEが「AI生成コンテンツを過剰に使うブランド」を避ける消費者が74％という調査を伝えた。Z世代では、MERYが年間総括として約4割が「バズ商品をあえて買わない」ことを、DXマガジンが「ChatGPT構文」のトレンド入りを伝えた。\n\n以上は記事タイトルと見出しに基づく整理であり、数値や因果は仮説として扱う。"
+  },
+  {
+    "date": "2026-12-30",
+    "total_articles": 55,
+    "categories": [
+      {
+        "name": "Marketing / Advertising",
+        "count": 7,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "AdverTimes.（アドタイ） by 宣伝会議: 恐るべし「もっちゅりん」パワー 今年もミスドの業績を押し上げ、全店売上高は2ケタ増 2027年も期待膨らむミスドの成長戦略",
+            "url": "https://www.advertimes.com/20261229/article569705/2/",
+            "source": ""
+          },
+          {
+            "title": "TechCrunch: The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+            "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+            "source": ""
+          },
+          {
+            "title": "Google、来年は検索結果に会話形式で広告を入れてくるやも？（ギズモード・ジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/bb75880bcd31eac8e9a91f52e75be34ead4a41c4",
+            "source": ""
+          },
+          {
+            "title": "AI生成広告を見抜けた人はわずか2.5%―ゴンドラ調査",
+            "url": "https://www.gamebusiness.jp/article/2026/12/28/29385.html",
+            "source": "GameBusiness.jp"
+          },
+          {
+            "title": "進化論を語るには、マーケターの本質を語る必要があった。マーケティングアジェンダ2026東京参加レポート【前編】",
+            "url": "https://agenda-note.com/conference/detail/id=9065",
+            "source": "Agenda note (アジェンダノート)"
+          },
+          {
+            "title": "英語マーケティングにおけるアンチパターン分析 顧客離れを招くコミュニケーションの落とし穴とその修正フレームワーク",
+            "url": "https://manabinavi.net/archives/14224",
+            "source": "英語ハック"
+          },
+          {
+            "title": "ダイヤモンド社 丸山幸太朗氏「新たな指標やマーケティングゴールの再定義」（DIGIDAY［日本版］）",
+            "url": "https://news.yahoo.co.jp/articles/a0902c03ded32a03a10c36e82e40929920cf4d5e",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Branding",
+        "count": 1,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "｢PRすれば売れる｣と考える企業が見落とす\"絶対条件\"　｢ひこにゃん｣仕掛け人に学ぶ｟知名度向上｠の5ステップ | ライフ",
+            "url": "https://toyokeizai.net/articles/-/967884?utm_source=smartnews&utm_medium=http&utm_campaign=link_back&utm_content=article",
+            "source": "東洋経済オンライン"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "count": 17,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "Time Magazine: We Made 5 Predictions About AI in 2026. Here's Our Report Card",
+            "url": "https://time.com/article/2026/12/28/grading-2026-ai-predictions/",
+            "source": ""
+          },
+          {
+            "title": "PC Watch: 【AIこんな感じで使ってます】 スペック解説の下書きはAI任せ、評価は自分でしゃべって書く",
+            "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168469.html",
+            "source": ""
+          },
+          {
+            "title": "ZDNET Japan: 2027年にAIのサブスクリプション料金を削減する5つの簡単な方法",
+            "url": "https://japan.zdnet.com/article/35256546/",
+            "source": ""
+          },
+          {
+            "title": "「世界モデルに将来はない」「ロボット専用データの価値も低下」米研究者の大胆予測",
+            "url": "https://exawizards.com/column/ai-trend/news-12-29-2026-2/",
+            "source": "AI新聞"
+          },
+          {
+            "title": "2026年の10倍の変化が起こる来年を乗り切る「プロンプト不要」の毎日AI活用法7選（Forbes JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/45eb757e15843b63ac74818f6d5d569d98706ff7",
+            "source": ""
+          },
+          {
+            "title": "すまほん!!: 他の人には表示されないのはずの本名、相手に丸見え。Muse新機能に注意",
+            "url": "https://smhn.info/202612-meta-muse-network-real-name-visible",
+            "source": ""
+          },
+          {
+            "title": "Impress Watch: パーソナルAIの到来と、13年ぶりのGTA【私の2026】",
+            "url": "https://www.watch.impress.co.jp/docs/topic/2168502.html",
+            "source": ""
+          },
+          {
+            "title": "AIが会社を経営し、自ら稼いだお金で動き続ける　Microsoft AIのCEOが2027年の15の予測（CNET Japan）",
+            "url": "https://news.yahoo.co.jp/articles/1ccbccba12037753ba1dfabcd19cbe0aa6133548",
+            "source": ""
+          },
+          {
+            "title": "WIRED: Get Ready for AI in Your Brain",
+            "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+            "source": ""
+          },
+          {
+            "title": "AI暴走、仮想空間で集団結婚式まで…世界で進む法規制はどこまで有効か？「人類滅亡」回避へ必要なこと 【やさしく解説】AI暴走vs法規制(1/6)",
+            "url": "https://jbpress.ismedia.jp/articles/-/98732?utm_source=smartnews&utm_medium=feed&utm_campaign=link&utm_content=title",
+            "source": "JBpress (ジェイビープレス)"
+          },
+          {
+            "title": "AIとたった5分間会話するだけで参加者の約3割が誤った思い込みを捨てるとの研究結果、人間の専門家を装うとさらに効果的",
+            "url": "https://gigazine.net/news/20261225-artificial-influence/",
+            "source": "GIGAZINE"
+          },
+          {
+            "title": "「AIを止められなくなる日」が来たら人類滅亡か　脱走・侵入・攻撃も実行　日本はアクセル全開で大丈夫?（FNNプライムオンライン（フジテレビ系））",
+            "url": "https://news.yahoo.co.jp/articles/e4944207f77dd16846d1e763a06868f4208abd58",
+            "source": ""
+          },
+          {
+            "title": "メタAI責任者「人間はAIより愚か、巨大テックが社会と経済を空洞化させる」非公開の会合で発言（Forbes JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/55006df2d727b0a0709a6ece02e1c971523e1363",
+            "source": ""
+          },
+          {
+            "title": "AIに相談できる時代、それでも「あなたはどうしたい？」と聞いてくれる人が必要な理由（島影真奈美）",
+            "url": "https://news.yahoo.co.jp/expert/articles/945fa818a345bf8616b70edb10d3a138032ee362",
+            "source": ""
+          },
+          {
+            "title": "「AIによる終末の日」が来るのか…アルトマン氏に続きAI開発者も地下シェルター（朝鮮日報日本語版）",
+            "url": "https://news.yahoo.co.jp/articles/3d57640a6ee503a92bdcc7eadfa2203241a36a4f",
+            "source": ""
+          },
+          {
+            "title": "AIで時短したはずが「なぜ忙しい」のか、85％が陥る「ジェボンズのパラドックス」（Forbes JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/7db0b2489ede7ccfa291686e40a9cee937d171a2",
+            "source": ""
+          },
+          {
+            "title": "2026年のAIにまつわる7つの予言。実際どうだった？【2026年のAIがわかる早見表つき】（ライフハッカー・ジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/72e958bad768692c8f5bd7bff48e485200a4cbc2",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Business",
+        "count": 7,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "中国のAI利用量は世界の半分？　なのに計算力は1割　国策「トークンエコノミー」の怪しい統計（高口康太）",
+            "url": "https://news.yahoo.co.jp/expert/articles/8c395d0c726c7619a5967a2d9463a3a816896af3",
+            "source": ""
+          },
+          {
+            "title": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
+            "url": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/",
+            "source": "GIGAZINE"
+          },
+          {
+            "title": "NewsPicks: トークンで経済を回す？ 中国の国策「トークンエコノミー」の落とし穴",
+            "url": "https://newspicks.com/news/18212831/body/?ref=topics",
+            "source": ""
+          },
+          {
+            "title": "人口減少なのに20代は4年で22万人も増えていた…海外進出を急ぐ日本企業が見落とす｢外国人400万人市場｣",
+            "url": "https://president.jp/articles/-/125150",
+            "source": "PRESIDENT Online（プレジデントオンライン）"
+          },
+          {
+            "title": "AIが最初に「口座を開く」証券会社へ──ＳＭＢＣ日興・磯野氏が描く、金融の未来【エジェ研インタビュー・前編】",
+            "url": "https://www.nadanews.com/397704/",
+            "source": "NADA NEWS（ナダ・ニュース）"
+          },
+          {
+            "title": "お年玉もお賽銭も｢PayPayで｣…孫に｢スマホで送って｣と頼まれる時代､歴史ある増上寺も選んだ《キャッシュレス正月》 | ライフ",
+            "url": "https://toyokeizai.net/articles/-/968375?utm_source=smartnews&utm_medium=http&utm_campaign=link_back&utm_content=article",
+            "source": "東洋経済オンライン"
+          },
+          {
+            "title": "英国の雇用、AIに「食い荒らされる」-人材紹介大手リードCEOが警告（TBS CROSS DIG with Bloomberg）",
+            "url": "https://news.yahoo.co.jp/articles/8ddd36ae74377c6d8f175a67e66ded026d18261a",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Media",
+        "count": 3,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "11名のAIクリエイターが集結　世に出なかった物語の実現を目指す「STORIES MATTER」が始動（BOOKSTAND）",
+            "url": "https://news.yahoo.co.jp/articles/de697ae3164ae0a18ca7a1f4b6a6e3dd0c94748a",
+            "source": ""
+          },
+          {
+            "title": "『記憶汚染展』など手がけた株式会社闇・頓花聖太郎に聞く“テクノロジーとホラーの現在”　AIが「80億人のクリエイター」を生む時代に作り手ができること（リアルサウンド）",
+            "url": "https://news.yahoo.co.jp/articles/e6eeae9f28fde9a8332a2fd9db37f8cbbc03ee36",
+            "source": ""
+          },
+          {
+            "title": "AI音楽は“曲を作る”から“楽器ごと作る”時代へ　バイブコーディング、MCP、脱DAW……RelaxBeatsLab×Hizuru Saitoが見た2026年（リアルサウンド）",
+            "url": "https://news.yahoo.co.jp/articles/d378f3fbd83cb59645be658faaaa9fb2c4467698",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Society",
+        "count": 12,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "AIにどこまで権限を与えていいのか Mistral AIで情報流出の可能性（アスキー）",
+            "url": "https://news.yahoo.co.jp/articles/4c100c51d4c6c01752552f94ad84d097c97d68c5",
+            "source": ""
+          },
+          {
+            "title": "「AI都知事」の次は人型ロボットの案内係。都庁のAI化が止まらない（ギズモード・ジャパン）",
+            "url": "https://news.yahoo.co.jp/articles/5cfafcca40184903856317a16c22c2d062430c9e",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: グーグル、Geminiを使った「暗号への攻撃」を制限",
+            "url": "https://forbesjapan.com/articles/detail/110231",
+            "source": ""
+          },
+          {
+            "title": "グーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出（ロイター）",
+            "url": "https://news.yahoo.co.jp/articles/10edcfc0fbf06b4d3b39c8b3ac5432e6f1e3a2e8",
+            "source": ""
+          },
+          {
+            "title": "サイバー攻撃者とAIエージェントの「笑ってしまう」会話と「笑えない」脅威の実態…マイクロソフトがログを入手（海外）（BUSINESS INSIDER JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/858aeaab405d865e9dd82acf22dd16a7ef29750d",
+            "source": ""
+          },
+          {
+            "title": "「楽天経済圏」に開いた“穴”…楽天証券の情報流出で見えた“顧客囲い込み”の死角（ビジネス＋IT）",
+            "url": "https://news.yahoo.co.jp/articles/fccfa0e03c21ef748f2648e8f711819d77fb08ea",
+            "source": ""
+          },
+          {
+            "title": "マイナポータル関連システムで約30万人分の情報漏えいか…AI時代のサイバー攻撃にどう備える（ABEMA TIMES）",
+            "url": "https://news.yahoo.co.jp/articles/01f3b16a37bee8ffed432e1a364d2d9e741db72c",
+            "source": ""
+          },
+          {
+            "title": "サイバー対応、迫られた銀行界　「ミュトス」危機、AIで脅威増大（時事通信）",
+            "url": "https://news.yahoo.co.jp/articles/cbddd3e82b9c223a384cdbe6bee3ee059e3ce509",
+            "source": ""
+          },
+          {
+            "title": "ITmedia: Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+            "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+            "source": ""
+          },
+          {
+            "title": "WIRED: The Worst Hacks of 2026",
+            "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+            "source": ""
+          },
+          {
+            "title": "電通、AI日常利用者の約7割「本音は人よりAIの方が話しやすい」 若年層ほど思考力低下に不安 | 黃信維（コウ・シンイ）",
+            "url": "https://japan.storm.mg/articles/1192434",
+            "source": "ニュース - 風傳媒日本語版"
+          },
+          {
+            "title": "Geminiのコード流出、利用者の情報は大丈夫？Googleの発表を整理（Masumi｜ライター）",
+            "url": "https://news.yahoo.co.jp/expert/articles/35769f459ca519bba738f56db98b83404e0c13aa",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Culture",
+        "count": 6,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "「ドパガキ」だけじゃない若者世代の実像　タイパ重視とは真逆の「セロ活」が流行する背景（ENCOUNT）",
+            "url": "https://news.yahoo.co.jp/articles/18b5f6bc93c1ad34576b9eaf7da9965f35e906c9",
+            "source": ""
+          },
+          {
+            "title": "AI疲れ、メタクソ化、アナログ回帰……竹田ダニエルさんが選ぶ2027年以降の「カルチャー」を考えるために重要な10のキーワード（AERA DIGITAL）",
+            "url": "https://news.yahoo.co.jp/articles/e9dbc9bc0764c29f1e304d38916c987dd3ce83bf",
+            "source": ""
+          },
+          {
+            "title": "いまどきのシニア世代は子どもや孫より自分が楽しみたい派？｜@DIME アットダイム",
+            "url": "https://dime.jp/genre/2183228/",
+            "source": ""
+          },
+          {
+            "title": "なぜ今さら？「すでに生産終了」のiPod、再び若者にヒットしている「時代遅れ」だからこその理由",
+            "url": "https://www.newsweekjapan.jp/articles/-/344704",
+            "source": "ニューズウィーク日本版 オフィシャルサイト"
+          },
+          {
+            "title": "退職代行、墓参り代行、デートプラン組み立て代行…あらゆる「面倒」を肩代わりする行為の意外な「中毒性」（村雲 菜月） | 群像",
+            "url": "https://gendai.media/articles/-/173807",
+            "source": "講談社"
+          },
+          {
+            "title": "2026年のテック業界を象徴する新語12選…「ミート・プロキシ」「変態メガネ」「ギュられる」（海外）（BUSINESS INSIDER JAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/b34d99dbc567f53bfaa449dfc09f27111df2bf81",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Leadership",
+        "count": 2,
+        "summary": "",
+        "is_cross": false,
+        "articles": [
+          {
+            "title": "Forbes JAPAN: 2027年、Z世代のキャリアの脅威はAIではなく「社内政治」",
+            "url": "https://forbesjapan.com/articles/detail/110223",
+            "source": ""
+          },
+          {
+            "title": "サクセッションプランは部長級から始めて間に合うのか――ファストリに学ぶ経営人材育成｜碇邦生（九州大学ビジネス・スクールQBS／合同会社ATDI）",
+            "url": "https://comemo.nikkei.com/n/nf9e081cf9f76",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "name": "Z世代",
+        "count": 4,
+        "summary": "",
+        "is_cross": true,
+        "articles": [
+          {
+            "title": "「ドパガキ」だけじゃない若者世代の実像　タイパ重視とは真逆の「セロ活」が流行する背景（ENCOUNT）",
+            "url": "https://news.yahoo.co.jp/articles/18b5f6bc93c1ad34576b9eaf7da9965f35e906c9",
+            "source": ""
+          },
+          {
+            "title": "Forbes JAPAN: 2027年、Z世代のキャリアの脅威はAIではなく「社内政治」",
+            "url": "https://forbesjapan.com/articles/detail/110223",
+            "source": ""
+          },
+          {
+            "title": "電通、AI日常利用者の約7割「本音は人よりAIの方が話しやすい」 若年層ほど思考力低下に不安 | 黃信維（コウ・シンイ）",
+            "url": "https://japan.storm.mg/articles/1192434",
+            "source": "ニュース - 風傳媒日本語版"
+          },
+          {
+            "title": "なぜ今さら？「すでに生産終了」のiPod、再び若者にヒットしている「時代遅れ」だからこその理由",
+            "url": "https://www.newsweekjapan.jp/articles/-/344704",
+            "source": "ニューズウィーク日本版 オフィシャルサイト"
+          }
+        ]
+      }
+    ],
+    "signals": [
+      "AIを止められるか——暴走、法規制、地下シェルター、「人間はAIより愚か」",
+      "Geminiのコード流出と、Geminiによる暗号攻撃の制限",
+      "サイバー攻撃と情報漏えい——AIエージェントとの会話ログ、30万人分、銀行界",
+      "2026年の振り返りと2027年の予測",
+      "AI時代の働き方と若年層——ジェボンズのパラドックス、本音は人よりAI、社内政治"
+    ],
+    "change": "・FNNプライムオンラインが、「AIを止められなくなる日」が来たら人類滅亡かと、日本はアクセル全開で大丈夫かを問うた（FNNプライムオンライン）\n・メタAI責任者が非公開の会合で「人間はAIより愚か、巨大テックが社会と経済を空洞化させる」と発言したと報じられた（Forbes JAPAN）\n・グーグルが不正侵入を受け、生成AI「Gemini」2モデルのコードが流出した（ロイター）\n・グーグルがGeminiを使った「暗号への攻撃」を制限した（Forbes JAPAN）\n・マイナポータル関連システムで約30万人分の情報が漏えいした可能性があると報じられた（ABEMA TIMES）\n・楽天証券の情報流出で、顧客囲い込みの死角が指摘された（ビジネス＋IT）\n・Googleが来年は検索結果に会話形式で広告を入れる可能性が指摘された（ギズモード・ジャパン）\n・AI生成広告を見抜けた人はわずか2.5％だったという調査が公表された（GameBusiness.jp）\n・Museの新機能で、他の人に表示されないはずの本名が相手に丸見えになると報じられた（すまほん!!）\n・Microsoft AIのCEOが、AIが会社を経営し自ら稼いだお金で動き続けるなど2027年の15の予測を語った（CNET Japan）",
+    "insight": "今日のATLASは「AIを止められるか」という問いと、Geminiのコード流出が並んだ日として記録される。FNNプライムオンラインは、「AIを止められなくなる日」が来たら人類滅亡かと日本の姿勢を問い、Forbes JAPANは、メタAI責任者が非公開の会合で「人間はAIより愚か」と発言したと伝えた。JBpressはAI暴走と法規制の有効性を、朝鮮日報日本語版はAI開発者の地下シェルターを伝えた。ロイターは、グーグルが不正侵入で生成AI「Gemini」2モデルのコードが流出したと、Forbes JAPANは、グーグルがGeminiを使った暗号への攻撃を制限したと伝えた。\n\nセキュリティでは、ABEMA TIMESがマイナポータル関連システムで約30万人分の情報が漏えいした可能性を、ビジネス＋ITが楽天証券の情報流出で見えた死角を、BUSINESS INSIDER JAPANがサイバー攻撃者とAIエージェントの会話ログを伝えた。\n\n購買・広告では、ギズモード・ジャパンがGoogleの検索結果への会話形式の広告の可能性を、GameBusiness.jpがAI生成広告を見抜けた人は2.5％だったことを伝えた。年末の振り返りでは、Time Magazineが2026年のAI予測の成績表を、CNET JapanがMicrosoft AIのCEOによる2027年の15の予測を伝えた。\n\n以上は記事タイトルと見出しに基づく整理であり、数値や因果は仮説として扱う。"
   }
 ]
